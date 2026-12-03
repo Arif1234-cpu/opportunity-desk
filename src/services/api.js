@@ -3,7 +3,8 @@
  * Centralized API client connecting frontend to Express backend
  */
 
-const API_BASE = '/api';
+// const API_BASE = '/api';
+const API_BASE = `${(import.meta.env.VITE_API_URL || '').replace(/\/$/, '')}/api`;
 
 function getAuthHeaders() {
   const token = localStorage.getItem('oppdesk_token');
