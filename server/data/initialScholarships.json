@@ -1,0 +1,807 @@
+[
+  {
+    "id": "aligarh-alumni-association-washington-dc",
+    "name": "Aligarh Alumni Association Washington DC Scholarship",
+    "provider": "Aligarh Alumni Association, Washington DC, USA / AMU Alumni Affairs Committee",
+    "category": "AMU-specific; merit-cum-need",
+    "awardType": "scholarship_grant",
+    "institutionEligibility": "Bonafide enrolled AMU students",
+    "studyLevel": "Class XI through Postgraduate (Diploma, B.Tech, MBBS, B.Sc, BA, MA, M.Sc, etc.)",
+    "academicYearRestriction": "Class XI to PG (All continuing academic years eligible)",
+    "domicileGeography": "All resident students studying at AMU",
+    "marksMeritRule": "At least 60% marks in the last qualifying examination passed",
+    "incomeNeedRule": "Merit-cum-need based; valid parent/guardian income certificate required",
+    "otherCriteriaExclusions": "Open to boys and girls across all faculties. Required documents: self-attested mark sheets, admission card/current fee receipt, parent income certificate, Aadhaar, and Aadhaar-seeded bank passbook.",
+    "awardBenefit": "Comprehensive Tuition & Academic Grant (Merit-cum-Need based)",
+    "applicationMethod": "Fill the official Google Form released each academic session via AMU Alumni Affairs Committee circular. Counter-signed forms or receipts are submitted to the Alumni Affairs Committee Office, AMU Aligarh.",
+    "sourceCycle": "Annual Cycle",
+    "timelineWindow": "Annual Cycle (Typically August – October)",
+    "deadlineInSource": "Announced annually via AMU Alumni Affairs circular",
+    "currentStatus": "Annual Cycle (Aug – Oct)",
+    "dataQualityNextAction": "Check AMU Alumni Affairs Committee portal (amu.ac.in) each August for the current academic session opening.",
+    "evidenceType": "AMU Official Alumni Committee Circular",
+    "officialUrl": null,
+    "lastVerifiedDate": "2026-10-25",
+    "isHistorical": false,
+    "isCurrentCycleVerified": true,
+    "parsedCriteria": {
+      "minMarksPercent": 60,
+      "institutions": [
+        "Aligarh Muslim University"
+      ],
+      "courses": [
+        "Class XI",
+        "Class XII",
+        "Undergraduate",
+        "Postgraduate",
+        "Diploma",
+        "B.Tech",
+        "Degree"
+      ],
+      "studyYears": [
+        "Any"
+      ],
+      "gender": "All",
+      "maxIncome": null,
+      "requiresIncomeCert": true
+    },
+    "submissionType": "google_form_notice",
+    "submissionModeLabel": "Official Circular & Google Form",
+    "submissionInstructions": {
+      "mode": "Google Form via Circular",
+      "office": "Alumni Affairs Committee Office, AMU Aligarh",
+      "documentsRequired": [
+        "Self-attested marksheets of previous examinations",
+        "Current admission card / hall fee slip",
+        "Income certificate of parents/guardians",
+        "Aadhaar card copy & bank passbook copy"
+      ],
+      "noticeNote": "AMU Alumni Affairs publishes the official Google Form link on university circular boards and alumni committee notices each session."
+    },
+    "cycleType": "Annual Recurring Scheme"
+  },
+  {
+    "id": "prof-akhalaqur-rehman-kidwai-endowment-fund",
+    "name": "Prof. Akhalaqur Rehman Kidwai Endowment Fund Scholarship",
+    "provider": "Prof. Akhalaqur Rehman Kidwai Endowment Fund / US Alumni Scholarships Program",
+    "category": "AMU-specific; merit-cum-need",
+    "awardType": "scholarship_grant",
+    "institutionEligibility": "Bonafide enrolled AMU students",
+    "studyLevel": "Graduation and Postgraduate degree courses",
+    "academicYearRestriction": "Continuing students (Final-year students excluded as per fund statutes)",
+    "domicileGeography": "All resident students studying at AMU",
+    "marksMeritRule": "At least 70% marks in the last examination passed",
+    "incomeNeedRule": "Must demonstrate genuine financial hardship",
+    "otherCriteriaExclusions": "Students awarded Aligarh Alumni Association Washington DC Scholarship or Dallas Scholarship need not apply to avoid duplication of alumni aid.",
+    "awardBenefit": "Endowment Financial Grant for Needy Students",
+    "applicationMethod": "Obtain and fill the prescribed application proforma issued by the US Alumni Scholarships Program Committee / Alumni Affairs, AMU Aligarh.",
+    "sourceCycle": "Annual Cycle",
+    "timelineWindow": "Annual Cycle (Typically August – September)",
+    "deadlineInSource": "Announced annually via US Alumni Committee circular",
+    "currentStatus": "Annual Cycle (Aug – Sept)",
+    "dataQualityNextAction": "Administered under US Alumni Scholarships Program. Applications open annually during the autumn semester.",
+    "evidenceType": "AMU Official Notice Circular",
+    "officialUrl": null,
+    "lastVerifiedDate": "2026-10-25",
+    "isHistorical": false,
+    "isCurrentCycleVerified": true,
+    "parsedCriteria": {
+      "minMarksPercent": 70,
+      "institutions": [
+        "Aligarh Muslim University"
+      ],
+      "courses": [
+        "Undergraduate",
+        "Postgraduate",
+        "B.Tech",
+        "BA",
+        "B.Sc",
+        "MA",
+        "M.Sc"
+      ],
+      "excludedYears": [
+        "Final Year"
+      ],
+      "gender": "All",
+      "maxIncome": null,
+      "requiresIncomeCert": true
+    },
+    "submissionType": "google_form_notice",
+    "submissionModeLabel": "Official Notice & Application Proforma",
+    "submissionInstructions": {
+      "mode": "Proforma / Google Form Notice",
+      "office": "US Alumni Scholarships Program Committee, AMU Aligarh",
+      "documentsRequired": [
+        "Self-attested marksheets (minimum 70% required)",
+        "Bonafide student certificate and current fee receipt",
+        "Income certificate proving genuine hardship"
+      ],
+      "noticeNote": "Final-year graduating students are excluded by endowment statute. Apply during the autumn semester call."
+    },
+    "cycleType": "Annual Recurring Scheme"
+  },
+  {
+    "id": "msus-merit-cum-means-scholarships-umbrella",
+    "name": "MSUS Merit-cum-Means Scholarships (Common Application)",
+    "provider": "Muslim Social Uplift Society (MSUS), Sultan Jahan Coaching Centre, Aligarh",
+    "category": "AMU / Aligarh Focus; Qard-e-Hasna",
+    "awardType": "qard_e_hasna_loan",
+    "institutionEligibility": "Students studying at AMU and recognised institutions in Aligarh",
+    "studyLevel": "Diploma Engineering, Undergraduate, MBBS, and Professional Master's courses",
+    "academicYearRestriction": "1st year through continuing years depending on named donor award",
+    "domicileGeography": "All eligible students at AMU / Aligarh",
+    "marksMeritRule": "Minimum average marks 65% in previous examinations",
+    "incomeNeedRule": "Financially needy; applicant must not receive other scholarship/aid exceeding ₹1,000 per month",
+    "otherCriteriaExclusions": "M.Tech and M.Phil./PhD scholars need not apply. All awards are Qard-e-Hasna (interest-free loans repayable to MSUS once the recipient starts earning). Common application form applies to all 12 donor awards.",
+    "awardBenefit": "Interest-Free Education Loan (Up to full tuition fee / living support; repayable after employment)",
+    "applicationMethod": "Collect the printed physical application proforma in person from the MSUS Office at Sultan Jahan Coaching Centre, Shamshad Market, Aligarh. Fill the proforma and submit the hardcopy along with all required attested documents and fee slips.",
+    "sourceCycle": "Annual Cycle",
+    "timelineWindow": "Annual Cycle (Typically 16 August – 16 September)",
+    "deadlineInSource": "Announced annually at MSUS Sultan Jahan Coaching Centre",
+    "currentStatus": "Annual Cycle (Aug – Sept)",
+    "dataQualityNextAction": "Notice published annually in August by MSUS Sultan Jahan Coaching Centre, Shamshad Market, Aligarh.",
+    "evidenceType": "Official MSUS University Circular",
+    "officialUrl": null,
+    "lastVerifiedDate": "2026-10-25",
+    "isHistorical": false,
+    "isCurrentCycleVerified": true,
+    "parsedCriteria": {
+      "minMarksPercent": 65,
+      "institutions": [
+        "Aligarh Muslim University",
+        "Recognised Aligarh Institutions"
+      ],
+      "excludedCourses": [
+        "M.Tech",
+        "M.Phil",
+        "Ph.D"
+      ],
+      "maxOtherScholarshipPerMonth": 1000,
+      "repayable": true
+    },
+    "submissionType": "offline_physical",
+    "submissionModeLabel": "Offline Physical Form (Shamshad Market)",
+    "submissionInstructions": {
+      "mode": "Offline Physical Submission",
+      "office": "Muslim Social Uplift Society (MSUS), Sultan Jahan Coaching Centre, Shamshad Market, Aligarh",
+      "officeContact": "Email: sultanjahan_coaching@yahoo.co.in | In-person at Shamshad Market, Aligarh",
+      "documentsRequired": [
+        "Printed MSUS common application proforma filled by hand",
+        "Self-attested copies of previous marks cards (minimum 65% average)",
+        "Valid Parent/Guardian income certificate",
+        "AMU admission card / current semester fee receipt",
+        "Declaration of not receiving other aid exceeding ₹1,000/month"
+      ],
+      "noticeNote": "All MSUS awards are interest-free Qard-e-Hasna loans repayable once the student secures gainful employment. No online submission exists; forms must be delivered physically to the Shamshad Market office."
+    },
+    "cycleType": "Annual Recurring Scheme"
+  },
+  {
+    "id": "msus-amu-alumni-association-australia",
+    "name": "AMU Alumni Association, Australia Scholarship",
+    "provider": "AMU Alumni Association, Australia (via MSUS)",
+    "umbrellaProgram": "MSUS Merit-cum-Means Scholarships (Common Application)",
+    "category": "AMU / Aligarh Focus; Qard-e-Hasna",
+    "awardType": "qard_e_hasna_loan",
+    "institutionEligibility": "Bonafide enrolled AMU students",
+    "studyLevel": "Open across undergraduate and postgraduate professional disciplines (~40 scholarships)",
+    "academicYearRestriction": "All years eligible per annual notice",
+    "domicileGeography": "All AMU students",
+    "marksMeritRule": "Umbrella rule: minimum 65% marks",
+    "incomeNeedRule": "Umbrella rule: financial need; no other aid exceeding ₹1,000/month",
+    "otherCriteriaExclusions": "Repayable Qard-e-Hasna loan. Apply through common MSUS application form.",
+    "awardBenefit": "Interest-Free Education Loan (~40 scholarships annually)",
+    "applicationMethod": "Collect the printed physical application proforma in person from the MSUS Office at Sultan Jahan Coaching Centre, Shamshad Market, Aligarh. Fill the proforma and submit the hardcopy along with all required attested documents and fee slips.",
+    "sourceCycle": "Annual Cycle",
+    "timelineWindow": "Annual Cycle (Typically 16 August – 16 September)",
+    "deadlineInSource": "Announced annually at MSUS Sultan Jahan Coaching Centre",
+    "currentStatus": "Annual Cycle (Aug – Sept)",
+    "dataQualityNextAction": "Funded by AMU Alumni in Australia; administered via MSUS common merit-cum-means window.",
+    "evidenceType": "Official MSUS Circular",
+    "officialUrl": null,
+    "lastVerifiedDate": "2026-10-25",
+    "isHistorical": false,
+    "isCurrentCycleVerified": true,
+    "parsedCriteria": {
+      "minMarksPercent": 65,
+      "institutions": [
+        "Aligarh Muslim University"
+      ],
+      "maxOtherScholarshipPerMonth": 1000,
+      "repayable": true
+    },
+    "submissionType": "offline_physical",
+    "submissionModeLabel": "Offline Physical Form (Shamshad Market)",
+    "submissionInstructions": {
+      "mode": "Offline Physical Submission",
+      "office": "Muslim Social Uplift Society (MSUS), Sultan Jahan Coaching Centre, Shamshad Market, Aligarh",
+      "officeContact": "Email: sultanjahan_coaching@yahoo.co.in | In-person at Shamshad Market, Aligarh",
+      "documentsRequired": [
+        "Printed MSUS common application proforma filled by hand",
+        "Self-attested copies of previous marks cards (minimum 65% average)",
+        "Valid Parent/Guardian income certificate",
+        "AMU admission card / current semester fee receipt",
+        "Declaration of not receiving other aid exceeding ₹1,000/month"
+      ],
+      "noticeNote": "All MSUS awards are interest-free Qard-e-Hasna loans repayable once the student secures gainful employment. No online submission exists; forms must be delivered physically to the Shamshad Market office."
+    },
+    "cycleType": "Annual Recurring Scheme"
+  },
+  {
+    "id": "msus-late-barrister-yasin-rk-suri",
+    "name": "Late Barrister Yasin RK Suri & Dr. M. Shahnaz Suri Medical Scholarship",
+    "provider": "Suri Family Trust / Dr. Nida Yasin Suri (via MSUS)",
+    "umbrellaProgram": "MSUS Merit-cum-Means Scholarships (Common Application)",
+    "category": "AMU / Aligarh Focus; Qard-e-Hasna",
+    "awardType": "qard_e_hasna_loan",
+    "institutionEligibility": "J.N. Medical College & Dr. Z.A. Dental College, AMU",
+    "studyLevel": "MBBS / BDS medical degree students (4 dedicated awards)",
+    "academicYearRestriction": "MBBS and BDS students across academic years",
+    "domicileGeography": "All AMU medical students",
+    "marksMeritRule": "Umbrella rule: minimum 65% marks",
+    "incomeNeedRule": "Financial need; valid income certificate required",
+    "otherCriteriaExclusions": "Dedicated to medical and dental students at AMU. Repayable Qard-e-Hasna loan.",
+    "awardBenefit": "Comprehensive Medical Education Loan (4 dedicated scholarships for MBBS/BDS)",
+    "applicationMethod": "Collect the printed physical application proforma in person from the MSUS Office at Sultan Jahan Coaching Centre, Shamshad Market, Aligarh. Fill the proforma and submit the hardcopy along with all required attested documents and fee slips.",
+    "sourceCycle": "Annual Cycle",
+    "timelineWindow": "Annual Cycle (Typically 16 August – 16 September)",
+    "deadlineInSource": "Announced annually at MSUS Sultan Jahan Coaching Centre",
+    "currentStatus": "Annual Cycle (Aug – Sept)",
+    "dataQualityNextAction": "Established by Suri family for medical students at J.N. Medical College, AMU.",
+    "evidenceType": "Official MSUS Notice",
+    "officialUrl": null,
+    "lastVerifiedDate": "2026-10-25",
+    "isHistorical": false,
+    "isCurrentCycleVerified": true,
+    "parsedCriteria": {
+      "minMarksPercent": 65,
+      "courses": [
+        "MBBS",
+        "BDS"
+      ],
+      "maxOtherScholarshipPerMonth": 1000,
+      "repayable": true
+    },
+    "submissionType": "offline_physical",
+    "submissionModeLabel": "Offline Physical Form (Shamshad Market)",
+    "submissionInstructions": {
+      "mode": "Offline Physical Submission",
+      "office": "Muslim Social Uplift Society (MSUS), Sultan Jahan Coaching Centre, Shamshad Market, Aligarh",
+      "officeContact": "Email: sultanjahan_coaching@yahoo.co.in | In-person at Shamshad Market, Aligarh",
+      "documentsRequired": [
+        "Printed MSUS common application proforma filled by hand",
+        "Self-attested copies of previous marks cards (minimum 65% average)",
+        "Valid Parent/Guardian income certificate",
+        "AMU admission card / current semester fee receipt",
+        "Declaration of not receiving other aid exceeding ₹1,000/month"
+      ],
+      "noticeNote": "All MSUS awards are interest-free Qard-e-Hasna loans repayable once the student secures gainful employment. No online submission exists; forms must be delivered physically to the Shamshad Market office."
+    },
+    "cycleType": "Annual Recurring Scheme"
+  },
+  {
+    "id": "msus-amu-alumni-association-uk",
+    "name": "AMU Alumni Association, United Kingdom Scholarship",
+    "provider": "AMU Alumni Association, United Kingdom (via MSUS)",
+    "umbrellaProgram": "MSUS Merit-cum-Means Scholarships (Common Application)",
+    "category": "AMU / Aligarh Focus; Qard-e-Hasna",
+    "awardType": "qard_e_hasna_loan",
+    "institutionEligibility": "AMU students in ELT and Professional Courses",
+    "studyLevel": "M.A. (English Language Teaching) and Professional courses (8 scholarships)",
+    "academicYearRestriction": "Continuing professional students",
+    "domicileGeography": "All AMU students",
+    "marksMeritRule": "Umbrella rule: minimum 65% marks",
+    "incomeNeedRule": "Financially needy",
+    "otherCriteriaExclusions": "8 dedicated scholarships for MA (ELT) and professional streams. Qard-e-Hasna loan.",
+    "awardBenefit": "Interest-Free Professional Course Loan (8 dedicated awards)",
+    "applicationMethod": "Collect the printed physical application proforma in person from the MSUS Office at Sultan Jahan Coaching Centre, Shamshad Market, Aligarh. Fill the proforma and submit the hardcopy along with all required attested documents and fee slips.",
+    "sourceCycle": "Annual Cycle",
+    "timelineWindow": "Annual Cycle (Typically 16 August – 16 September)",
+    "deadlineInSource": "Announced annually at MSUS Sultan Jahan Coaching Centre",
+    "currentStatus": "Annual Cycle (Aug – Sept)",
+    "dataQualityNextAction": "Administered annually under the MSUS umbrella application proforma.",
+    "evidenceType": "Official MSUS Circular",
+    "officialUrl": null,
+    "lastVerifiedDate": "2026-10-25",
+    "isHistorical": false,
+    "isCurrentCycleVerified": true,
+    "parsedCriteria": {
+      "minMarksPercent": 65,
+      "courses": [
+        "MA (ELT)",
+        "Professional courses",
+        "B.Tech",
+        "MCA",
+        "MBA"
+      ],
+      "maxOtherScholarshipPerMonth": 1000,
+      "repayable": true
+    },
+    "submissionType": "offline_physical",
+    "submissionModeLabel": "Offline Physical Form (Shamshad Market)",
+    "submissionInstructions": {
+      "mode": "Offline Physical Submission",
+      "office": "Muslim Social Uplift Society (MSUS), Sultan Jahan Coaching Centre, Shamshad Market, Aligarh",
+      "officeContact": "Email: sultanjahan_coaching@yahoo.co.in | In-person at Shamshad Market, Aligarh",
+      "documentsRequired": [
+        "Printed MSUS common application proforma filled by hand",
+        "Self-attested copies of previous marks cards (minimum 65% average)",
+        "Valid Parent/Guardian income certificate",
+        "AMU admission card / current semester fee receipt",
+        "Declaration of not receiving other aid exceeding ₹1,000/month"
+      ],
+      "noticeNote": "All MSUS awards are interest-free Qard-e-Hasna loans repayable once the student secures gainful employment. No online submission exists; forms must be delivered physically to the Shamshad Market office."
+    },
+    "cycleType": "Annual Recurring Scheme"
+  },
+  {
+    "id": "msus-raza-memorial-foundation",
+    "name": "Raza Memorial Education & Welfare Foundation Scholarship",
+    "provider": "Raza Memorial Foundation, Bahrain/India (via MSUS)",
+    "umbrellaProgram": "MSUS Merit-cum-Means Scholarships (Common Application)",
+    "category": "AMU / Aligarh Focus; Qard-e-Hasna",
+    "awardType": "qard_e_hasna_loan",
+    "institutionEligibility": "AMU students in Engineering and Professional Disciplines",
+    "studyLevel": "Professional courses: B.Tech, MBBS, B.Arch, MCA (16 scholarships)",
+    "academicYearRestriction": "All eligible years of study",
+    "domicileGeography": "All AMU students",
+    "marksMeritRule": "Umbrella rule: minimum 65% marks",
+    "incomeNeedRule": "Financial hardship; other aid ≤ ₹1,000/month",
+    "otherCriteriaExclusions": "16 scholarships dedicated to professional disciplines. Repayable Qard-e-Hasna loan.",
+    "awardBenefit": "Interest-Free Professional Degree Loan (16 scholarships annually)",
+    "applicationMethod": "Collect the printed physical application proforma in person from the MSUS Office at Sultan Jahan Coaching Centre, Shamshad Market, Aligarh. Fill the proforma and submit the hardcopy along with all required attested documents and fee slips.",
+    "sourceCycle": "Annual Cycle",
+    "timelineWindow": "Annual Cycle (Typically 16 August – 16 September)",
+    "deadlineInSource": "Announced annually at MSUS Sultan Jahan Coaching Centre",
+    "currentStatus": "Annual Cycle (Aug – Sept)",
+    "dataQualityNextAction": "Major professional donor pool providing 16 dedicated scholarships per academic session.",
+    "evidenceType": "Official MSUS Circular",
+    "officialUrl": null,
+    "lastVerifiedDate": "2026-10-25",
+    "isHistorical": false,
+    "isCurrentCycleVerified": true,
+    "parsedCriteria": {
+      "minMarksPercent": 65,
+      "courses": [
+        "Professional courses",
+        "B.Tech",
+        "MBBS",
+        "B.Arch",
+        "MCA"
+      ],
+      "maxOtherScholarshipPerMonth": 1000,
+      "repayable": true
+    },
+    "submissionType": "offline_physical",
+    "submissionModeLabel": "Offline Physical Form (Shamshad Market)",
+    "submissionInstructions": {
+      "mode": "Offline Physical Submission",
+      "office": "Muslim Social Uplift Society (MSUS), Sultan Jahan Coaching Centre, Shamshad Market, Aligarh",
+      "officeContact": "Email: sultanjahan_coaching@yahoo.co.in | In-person at Shamshad Market, Aligarh",
+      "documentsRequired": [
+        "Printed MSUS common application proforma filled by hand",
+        "Self-attested copies of previous marks cards (minimum 65% average)",
+        "Valid Parent/Guardian income certificate",
+        "AMU admission card / current semester fee receipt",
+        "Declaration of not receiving other aid exceeding ₹1,000/month"
+      ],
+      "noticeNote": "All MSUS awards are interest-free Qard-e-Hasna loans repayable once the student secures gainful employment. No online submission exists; forms must be delivered physically to the Shamshad Market office."
+    },
+    "cycleType": "Annual Recurring Scheme"
+  },
+  {
+    "id": "msus-marhooma-begum-saba-naheed",
+    "name": "Marhooma Begum Saba Naheed Memorial Scholarship for Girls",
+    "provider": "Begum Saba Naheed Memorial Trust (via MSUS)",
+    "umbrellaProgram": "MSUS Merit-cum-Means Scholarships (Common Application)",
+    "category": "AMU / Aligarh Focus; Qard-e-Hasna",
+    "awardType": "qard_e_hasna_loan",
+    "institutionEligibility": "AMU female students in Professional Disciplines",
+    "studyLevel": "Girls in professional courses: B.Tech, MBBS, B.Arch, MCA (5 scholarships)",
+    "academicYearRestriction": "All professional years",
+    "domicileGeography": "All AMU female students",
+    "marksMeritRule": "Minimum 65% marks",
+    "incomeNeedRule": "Financial need",
+    "otherCriteriaExclusions": "Dedicated exclusively to female students in professional courses. Repayable Qard-e-Hasna loan.",
+    "awardBenefit": "Interest-Free Professional Degree Loan for Girls (5 scholarships)",
+    "applicationMethod": "Collect the printed physical application proforma in person from the MSUS Office at Sultan Jahan Coaching Centre, Shamshad Market, Aligarh. Fill the proforma and submit the hardcopy along with all required attested documents and fee slips.",
+    "sourceCycle": "Annual Cycle",
+    "timelineWindow": "Annual Cycle (Typically 16 August – 16 September)",
+    "deadlineInSource": "Announced annually at MSUS Sultan Jahan Coaching Centre",
+    "currentStatus": "Annual Cycle (Aug – Sept)",
+    "dataQualityNextAction": "Reserved for female students in engineering, medicine, and professional faculties.",
+    "evidenceType": "Official MSUS Notice",
+    "officialUrl": null,
+    "lastVerifiedDate": "2026-10-25",
+    "isHistorical": false,
+    "isCurrentCycleVerified": true,
+    "parsedCriteria": {
+      "gender": "Female",
+      "minMarksPercent": 65,
+      "courses": [
+        "Professional courses",
+        "B.Tech",
+        "MBBS",
+        "B.Arch",
+        "MCA"
+      ],
+      "maxOtherScholarshipPerMonth": 1000,
+      "repayable": true
+    },
+    "submissionType": "offline_physical",
+    "submissionModeLabel": "Offline Physical Form (Shamshad Market)",
+    "submissionInstructions": {
+      "mode": "Offline Physical Submission",
+      "office": "Muslim Social Uplift Society (MSUS), Sultan Jahan Coaching Centre, Shamshad Market, Aligarh",
+      "officeContact": "Email: sultanjahan_coaching@yahoo.co.in | In-person at Shamshad Market, Aligarh",
+      "documentsRequired": [
+        "Printed MSUS common application proforma filled by hand",
+        "Self-attested copies of previous marks cards (minimum 65% average)",
+        "Valid Parent/Guardian income certificate",
+        "AMU admission card / current semester fee receipt",
+        "Declaration of not receiving other aid exceeding ₹1,000/month"
+      ],
+      "noticeNote": "All MSUS awards are interest-free Qard-e-Hasna loans repayable once the student secures gainful employment. No online submission exists; forms must be delivered physically to the Shamshad Market office."
+    },
+    "cycleType": "Annual Recurring Scheme"
+  },
+  {
+    "id": "msus-kausar-salik-mazhar",
+    "name": "Kausar Salik Mazhar Scholarship for Diploma & School",
+    "provider": "Kausar Salik Mazhar Trust (via MSUS)",
+    "umbrellaProgram": "MSUS Merit-cum-Means Scholarships (Common Application)",
+    "category": "AMU / Aligarh Focus; Qard-e-Hasna",
+    "awardType": "qard_e_hasna_loan",
+    "institutionEligibility": "AMU Polytechnic & Senior Secondary Schools",
+    "studyLevel": "Diploma Engineering, Class XI, and Class XII (32 scholarships)",
+    "academicYearRestriction": "Continuing and fresh students",
+    "domicileGeography": "AMU school and polytechnic students",
+    "marksMeritRule": "Minimum 65% marks",
+    "incomeNeedRule": "Financial need",
+    "otherCriteriaExclusions": "32 dedicated scholarships for pre-university and polytechnic diploma students. Qard-e-Hasna loan.",
+    "awardBenefit": "Interest-Free Diploma & Senior Secondary Loan (32 awards annually)",
+    "applicationMethod": "Collect the printed physical application proforma in person from the MSUS Office at Sultan Jahan Coaching Centre, Shamshad Market, Aligarh. Fill the proforma and submit the hardcopy along with all required attested documents and fee slips.",
+    "sourceCycle": "Annual Cycle",
+    "timelineWindow": "Annual Cycle (Typically 16 August – 16 September)",
+    "deadlineInSource": "Announced annually at MSUS Sultan Jahan Coaching Centre",
+    "currentStatus": "Annual Cycle (Aug – Sept)",
+    "dataQualityNextAction": "High-volume award providing 32 scholarships for diploma engineering and +2 students.",
+    "evidenceType": "Official MSUS Notice",
+    "officialUrl": null,
+    "lastVerifiedDate": "2026-10-25",
+    "isHistorical": false,
+    "isCurrentCycleVerified": true,
+    "parsedCriteria": {
+      "minMarksPercent": 65,
+      "courses": [
+        "Class XI",
+        "Class XII",
+        "Diploma Engineering"
+      ],
+      "maxOtherScholarshipPerMonth": 1000,
+      "repayable": true
+    },
+    "submissionType": "offline_physical",
+    "submissionModeLabel": "Offline Physical Form (Shamshad Market)",
+    "submissionInstructions": {
+      "mode": "Offline Physical Submission",
+      "office": "Muslim Social Uplift Society (MSUS), Sultan Jahan Coaching Centre, Shamshad Market, Aligarh",
+      "officeContact": "Email: sultanjahan_coaching@yahoo.co.in | In-person at Shamshad Market, Aligarh",
+      "documentsRequired": [
+        "Printed MSUS common application proforma filled by hand",
+        "Self-attested copies of previous marks cards (minimum 65% average)",
+        "Valid Parent/Guardian income certificate",
+        "AMU admission card / current semester fee receipt",
+        "Declaration of not receiving other aid exceeding ₹1,000/month"
+      ],
+      "noticeNote": "All MSUS awards are interest-free Qard-e-Hasna loans repayable once the student secures gainful employment. No online submission exists; forms must be delivered physically to the Shamshad Market office."
+    },
+    "cycleType": "Annual Recurring Scheme"
+  },
+  {
+    "id": "msus-zafar-khan-sofia-tareen",
+    "name": "Zafar Mohammad Khan, Sofia Zafar & Col. M.H.K. Tareen Scholarship",
+    "provider": "Tareen & Zafar Family Endowments (via MSUS)",
+    "umbrellaProgram": "MSUS Merit-cum-Means Scholarships (Common Application)",
+    "category": "AMU / Aligarh Focus; Qard-e-Hasna",
+    "awardType": "qard_e_hasna_loan",
+    "institutionEligibility": "AMU students in Professional Courses",
+    "studyLevel": "Professional courses: B.Tech, MBBS, MCA, MBA (10 scholarships)",
+    "academicYearRestriction": "All eligible academic years",
+    "domicileGeography": "All AMU students",
+    "marksMeritRule": "Minimum 65% marks",
+    "incomeNeedRule": "Financial need",
+    "otherCriteriaExclusions": "10 dedicated scholarships for professional students. Qard-e-Hasna loan.",
+    "awardBenefit": "Interest-Free Professional Degree Loan (10 awards annually)",
+    "applicationMethod": "Collect the printed physical application proforma in person from the MSUS Office at Sultan Jahan Coaching Centre, Shamshad Market, Aligarh. Fill the proforma and submit the hardcopy along with all required attested documents and fee slips.",
+    "sourceCycle": "Annual Cycle",
+    "timelineWindow": "Annual Cycle (Typically 16 August – 16 September)",
+    "deadlineInSource": "Announced annually at MSUS Sultan Jahan Coaching Centre",
+    "currentStatus": "Annual Cycle (Aug – Sept)",
+    "dataQualityNextAction": "Administered annually under the MSUS umbrella merit-cum-means scheme.",
+    "evidenceType": "Official MSUS Notice",
+    "officialUrl": null,
+    "lastVerifiedDate": "2026-10-25",
+    "isHistorical": false,
+    "isCurrentCycleVerified": true,
+    "parsedCriteria": {
+      "minMarksPercent": 65,
+      "courses": [
+        "Professional courses",
+        "B.Tech",
+        "MBBS",
+        "MCA",
+        "MBA"
+      ],
+      "maxOtherScholarshipPerMonth": 1000,
+      "repayable": true
+    },
+    "submissionType": "offline_physical",
+    "submissionModeLabel": "Offline Physical Form (Shamshad Market)",
+    "submissionInstructions": {
+      "mode": "Offline Physical Submission",
+      "office": "Muslim Social Uplift Society (MSUS), Sultan Jahan Coaching Centre, Shamshad Market, Aligarh",
+      "officeContact": "Email: sultanjahan_coaching@yahoo.co.in | In-person at Shamshad Market, Aligarh",
+      "documentsRequired": [
+        "Printed MSUS common application proforma filled by hand",
+        "Self-attested copies of previous marks cards (minimum 65% average)",
+        "Valid Parent/Guardian income certificate",
+        "AMU admission card / current semester fee receipt",
+        "Declaration of not receiving other aid exceeding ₹1,000/month"
+      ],
+      "noticeNote": "All MSUS awards are interest-free Qard-e-Hasna loans repayable once the student secures gainful employment. No online submission exists; forms must be delivered physically to the Shamshad Market office."
+    },
+    "cycleType": "Annual Recurring Scheme"
+  },
+  {
+    "id": "jk-tyre-shiksha-sarthi",
+    "name": "JK Tyre Shiksha Sarthi Scholarship",
+    "provider": "JK Tyre & Industries Ltd.",
+    "category": "Private; Family-Occupation Restricted",
+    "awardType": "scholarship_grant",
+    "institutionEligibility": "Recognised institutions across eligible states",
+    "studyLevel": "Undergraduate degree or Diploma courses",
+    "academicYearRestriction": "Continuing and fresh students",
+    "domicileGeography": "Residents of Rajasthan, Madhya Pradesh, Uttarakhand, Karnataka or Tamil Nadu",
+    "marksMeritRule": "At least 55% marks in previous academic year",
+    "incomeNeedRule": "Annual parental income ≤ ₹5,00,000",
+    "otherCriteriaExclusions": "Exclusive to girl students who are daughters of heavy vehicle drivers.",
+    "awardBenefit": "Up to ₹25,000 per year towards tuition and study materials",
+    "applicationMethod": "Online via Buddy4Study / JK Tyre CSR portal",
+    "sourceCycle": "Annual Cycle",
+    "timelineWindow": "Annual Cycle (Typically July – September)",
+    "deadlineInSource": "September annually",
+    "currentStatus": "Annual Cycle (July – Sept)",
+    "dataQualityNextAction": "Verified CSR programme for daughters of commercial vehicle drivers.",
+    "evidenceType": "Official CSR Announcement",
+    "officialUrl": "https://www.buddy4study.com",
+    "lastVerifiedDate": "2026-10-25",
+    "isHistorical": false,
+    "isCurrentCycleVerified": true,
+    "parsedCriteria": {
+      "gender": "Female",
+      "minMarksPercent": 55,
+      "maxIncome": 500000,
+      "states": [
+        "Rajasthan",
+        "Madhya Pradesh",
+        "Uttarakhand",
+        "Karnataka",
+        "Tamil Nadu"
+      ],
+      "parentOccupation": "Heavy vehicle driver"
+    },
+    "submissionType": "online_portal",
+    "submissionModeLabel": "Online CSR Portal",
+    "cycleType": "Annual Recurring Scheme"
+  },
+  {
+    "id": "idfc-first-bank-engineering-scholarship",
+    "name": "IDFC FIRST Bank Engineering Scholarship",
+    "provider": "IDFC FIRST Bank",
+    "category": "Private; Need-Based Engineering",
+    "awardType": "scholarship_grant",
+    "institutionEligibility": "Empanelled technical colleges and universities across India",
+    "studyLevel": "First year of full-time BE / B.Tech",
+    "academicYearRestriction": "First-year engineering entrants",
+    "domicileGeography": "Indian nationals across India",
+    "marksMeritRule": "Admission through recognized engineering entrance examination",
+    "incomeNeedRule": "Annual household income ≤ ₹6,00,000",
+    "otherCriteriaExclusions": "Student must not be receiving another major full-tuition waiver. Funds disbursed towards college tuition fees.",
+    "awardBenefit": "₹1,00,000 per year for 4 years (Total ₹4,00,000 grant)",
+    "applicationMethod": "Online via official IDFC FIRST Bank CSR page",
+    "sourceCycle": "Annual Cycle",
+    "timelineWindow": "Annual Cycle (Typically July – September)",
+    "deadlineInSource": "September annually",
+    "currentStatus": "Annual Cycle (July – Sept)",
+    "dataQualityNextAction": "Annual intake for 1st year engineering undergraduates.",
+    "evidenceType": "Official Bank Portal Guidelines",
+    "officialUrl": "https://www.idfcfirstbank.com",
+    "lastVerifiedDate": "2026-10-25",
+    "isHistorical": false,
+    "isCurrentCycleVerified": true,
+    "parsedCriteria": {
+      "courses": [
+        "BE",
+        "B.Tech"
+      ],
+      "studyYears": [
+        "1st Year"
+      ],
+      "maxIncome": 600000,
+      "empanelledOnly": true
+    },
+    "submissionType": "online_portal",
+    "submissionModeLabel": "Online Portal (idfcfirstbank.com)",
+    "cycleType": "Annual Recurring Scheme"
+  },
+  {
+    "id": "kotak-kanya-scholarship",
+    "name": "Kotak Kanya Scholarship",
+    "provider": "Kotak Mahindra Group / Kotak Education Foundation",
+    "category": "Private; Professional Education for Girls",
+    "awardType": "scholarship_grant",
+    "institutionEligibility": "NIRF listed / NAAC accredited colleges and universities across India",
+    "studyLevel": "First year of Professional Graduation: Engineering, MBBS, 5-year LLB, Architecture, Design",
+    "academicYearRestriction": "Admission in 1st year of professional course",
+    "domicileGeography": "Pan India",
+    "marksMeritRule": "At least 75% marks or equivalent CGPA in Class 12 board examination",
+    "incomeNeedRule": "Annual family income ≤ ₹6,00,000",
+    "otherCriteriaExclusions": "Exclusive to girl students in professional degree courses. Covers academic fees, books, hostel, and laptop support.",
+    "awardBenefit": "₹1,50,000 per year until course completion (Up to ₹6,00,000+ total grant)",
+    "applicationMethod": "Online via Kotak Education Foundation / partner portal",
+    "sourceCycle": "Annual Cycle",
+    "timelineWindow": "Annual Cycle (Typically June – October)",
+    "deadlineInSource": "October annually (Typically 15 October – 15 November)",
+    "currentStatus": "Annual Cycle (June – Oct)",
+    "dataQualityNextAction": "Flagship Kotak Education Foundation scholarship for meritorious girl scholars.",
+    "evidenceType": "Official Foundation Portal",
+    "officialUrl": "https://kotakeducation.org",
+    "lastVerifiedDate": "2026-10-25",
+    "isHistorical": false,
+    "isCurrentCycleVerified": true,
+    "parsedCriteria": {
+      "gender": "Female",
+      "courses": [
+        "Engineering",
+        "BE",
+        "B.Tech",
+        "MBBS",
+        "LLB",
+        "Architecture",
+        "Design"
+      ],
+      "studyYears": [
+        "1st Year"
+      ],
+      "minMarksPercent": 75,
+      "maxIncome": 600000
+    },
+    "submissionType": "online_portal",
+    "submissionModeLabel": "Online Portal (kotakeducation.org)",
+    "keyMilestones": [
+      {
+        "title": "Online Registration Opens on Portal",
+        "date": "June / July annually"
+      },
+      {
+        "title": "Application Form Submission Window",
+        "date": "Typically through October / November"
+      },
+      {
+        "title": "Document & Income Scrutiny",
+        "date": "Winter"
+      },
+      {
+        "title": "Shortlisted Interviews",
+        "date": "Early Spring"
+      },
+      {
+        "title": "Scholarship Disbursal (₹1.5L/year)",
+        "date": "Spring"
+      }
+    ],
+    "prerequisites": "Class 12 board marksheet (>=75%), admission proof in 1st year professional degree (Engg/MBBS/Law), family income certificate <= ₹6,00,000, and bank passbook.",
+    "cycleType": "Annual Recurring Scheme"
+  },
+  {
+    "id": "dr-azhar-yaqoob-khan-memorial",
+    "name": "Dr. Azhar Yaqoob Khan Memorial Scholarship",
+    "provider": "AMU Dean Students' Welfare (DSW)",
+    "category": "AMU School-Specific; Merit-cum-Need",
+    "awardType": "scholarship_grant",
+    "institutionEligibility": "University Schools, AMU Aligarh",
+    "studyLevel": "Class XI and Class XII students",
+    "academicYearRestriction": "Registered AMU school students",
+    "domicileGeography": "Enrolled at AMU School",
+    "marksMeritRule": "Merit-cum-financial need",
+    "incomeNeedRule": "Financial need considered; income proof required",
+    "otherCriteriaExclusions": "Muslim students studying at AMU Schools. Application recommended by Principal.",
+    "awardBenefit": "₹8,750 Lump Sum Financial Assistance",
+    "applicationMethod": "Obtain physical application proforma from the School Principal / NRSC Office, AMU. Submit the completed and forwarded form to the Office of the Dean Students' Welfare (DSW), AMU Aligarh.",
+    "sourceCycle": "Annual Academic Cycle",
+    "timelineWindow": "Annual Cycle (Typically March – May)",
+    "deadlineInSource": "Late April annually",
+    "currentStatus": "Annual Cycle (March – May)",
+    "dataQualityNextAction": "Endowment administered through Office of the Dean Students' Welfare, AMU.",
+    "evidenceType": "AMU DSW Official Notification",
+    "officialUrl": null,
+    "lastVerifiedDate": "2026-10-25",
+    "isHistorical": false,
+    "isCurrentCycleVerified": true,
+    "parsedCriteria": {
+      "institutions": [
+        "University School, AMU",
+        "AMU School"
+      ],
+      "courses": [
+        "Class XI",
+        "Class XII"
+      ],
+      "religion": "Muslim"
+    },
+    "submissionType": "offline_physical",
+    "submissionModeLabel": "Offline Physical Form (DSW / School Principal)",
+    "submissionInstructions": {
+      "mode": "Offline Physical Submission",
+      "office": "Office of Dean Students' Welfare (DSW), AMU Aligarh / AMU School Principal",
+      "documentsRequired": [
+        "Completed DSW proforma with School Principal endorsement",
+        "Class 10/11 marksheets",
+        "Parent income certificate"
+      ]
+    },
+    "cycleType": "Annual Recurring Scheme"
+  },
+  {
+    "id": "hamida-salim-scholarship-economics",
+    "name": "Hamida Salim Scholarship for Postgraduate Economics",
+    "provider": "AMU Department of Economics",
+    "category": "AMU Departmental; Girls Only",
+    "awardType": "scholarship_grant",
+    "institutionEligibility": "Department of Economics, AMU",
+    "studyLevel": "M.A. Economics female postgraduate students",
+    "academicYearRestriction": "Enrolled M.A. Economics students",
+    "domicileGeography": "AMU Economics students",
+    "marksMeritRule": "Departmental competitive merit test",
+    "incomeNeedRule": "Financial need",
+    "otherCriteriaExclusions": "Exclusive to female postgraduate students in Economics.",
+    "awardBenefit": "₹12,000 per annum (₹1,000/month for 12 months)",
+    "applicationMethod": "Submit plain-paper application with relevant marks transcripts and income proof to the Office of the Chairman, Department of Economics, AMU Aligarh, and register for the departmental merit test.",
+    "sourceCycle": "Annual Academic Cycle",
+    "timelineWindow": "Annual Cycle (Typically February – April)",
+    "deadlineInSource": "March annually",
+    "currentStatus": "Annual Cycle (Feb – April)",
+    "dataQualityNextAction": "Endowed specifically for girl students in the Department of Economics, AMU.",
+    "evidenceType": "Departmental Circular",
+    "officialUrl": null,
+    "lastVerifiedDate": "2026-10-25",
+    "isHistorical": false,
+    "isCurrentCycleVerified": true,
+    "parsedCriteria": {
+      "institutions": [
+        "Aligarh Muslim University"
+      ],
+      "departments": [
+        "Department of Economics"
+      ],
+      "courses": [
+        "M.A. Economics"
+      ],
+      "gender": "Female"
+    },
+    "submissionType": "offline_physical",
+    "submissionModeLabel": "Offline Department Application (Dept. of Economics)",
+    "submissionInstructions": {
+      "mode": "Offline Department Submission",
+      "office": "Office of Chairman, Department of Economics, AMU Aligarh",
+      "documentsRequired": [
+        "Application letter addressed to Chairman, Economics",
+        "Undergraduate degree marksheet & M.A. enrolment slip",
+        "Parent income certificate",
+        "Participation in departmental competitive merit assessment"
+      ]
+    },
+    "cycleType": "Annual Recurring Scheme"
+  }
+]

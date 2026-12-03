@@ -1,91 +1,68 @@
 import React from 'react';
-import { Wordmark } from './Wordmark';
-import { profileData } from '../data/profile';
-import { ArrowUp, Github, Linkedin, Mail } from 'lucide-react';
-import './Footer.css';
+import { ShieldCheck, Heart, Info, BookOpen } from 'lucide-react';
 
-export const Footer = () => {
-  const scrollToTop = () => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  };
-
+export function Footer() {
   return (
-    <footer className="footer" role="contentinfo">
-      <div className="container footer-container">
-        <div className="footer-top">
-          <div className="footer-brand-col">
-            <Wordmark size="md" showSubtitle={true} />
-            <p className="footer-tagline">
-              Computer Engineering undergraduate at ZHCET, AMU. Focused on Machine Learning, Computer Vision, and software engineering.
+    <footer className="footer">
+      <div className="container">
+        <div className="grid-3" style={{ marginBottom: '2rem' }}>
+          {/* Column 1: Platform Purpose */}
+          <div>
+            <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.75rem' }}>
+              <span style={{ color: '#2563eb', fontWeight: 800, fontSize: '1.2rem' }}>Opportunity</span>
+              <span style={{ color: '#0f172a', fontWeight: 800, fontSize: '1.2rem' }}>Desk</span>
+            </div>
+            <p style={{ fontSize: '0.85rem', color: '#64748b', lineHeight: 1.6 }}>
+              A transparent, verified scholarship and grant discovery platform. Built initially for Aligarh Muslim University (AMU) students, Uttar Pradesh state schemes, and National Scholarship Portal (NSP) programs.
             </p>
           </div>
 
-          <div className="footer-nav-col">
-            <span className="footer-col-heading">Navigation</span>
-            <ul className="footer-links">
-              <li><a href="#about">About Me</a></li>
-              <li><a href="#skills">Skills &amp; Tooling</a></li>
-              <li><a href="#projects">Engineering Projects</a></li>
-              <li><a href="#education">Education &amp; CPI</a></li>
-              <li><a href="#contact">Contact &amp; Connect</a></li>
+          {/* Column 2: Data Integrity Principles */}
+          <div>
+            <h4 style={{ fontSize: '0.9rem', fontWeight: 700, color: '#0f172a', marginBottom: '0.75rem', display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
+              <ShieldCheck size={16} style={{ color: '#2563eb' }} />
+              Data Integrity Standards
+            </h4>
+            <ul style={{ listStyle: 'none', fontSize: '0.825rem', color: '#64748b', display: 'flex', flexDirection: 'column', gap: '0.45rem' }}>
+              <li>• Records preserve exact source notices and page citations.</li>
+              <li>• Historical deadlines are never reused as current deadlines.</li>
+              <li>• Repayable loans (Qard-e-Hasna) are kept separate from grants.</li>
+              <li>• No fabricated statistics, counts, or decorative fake charts.</li>
             </ul>
           </div>
 
-          <div className="footer-social-col">
-            <span className="footer-col-heading">Direct Channels</span>
-            <div className="footer-social-links">
-              <a
-                href={profileData.socialLinks.github}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="footer-social-btn"
-                aria-label="GitHub Profile"
-              >
-                <Github size={18} aria-hidden="true" />
-                <span>GitHub</span>
-              </a>
-
-              <a
-                href={profileData.socialLinks.linkedin}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="footer-social-btn"
-                aria-label="LinkedIn Profile"
-              >
-                <Linkedin size={18} aria-hidden="true" />
-                <span>LinkedIn</span>
-              </a>
-
-              <a
-                href={profileData.socialLinks.gmailCompose}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="footer-social-btn"
-                aria-label="Direct Email via Gmail (opens in new tab)"
-              >
-                <Mail size={18} aria-hidden="true" />
-                <span>Email</span>
-              </a>
-            </div>
+          {/* Column 3: Engineering Context */}
+          <div>
+            <h4 style={{ fontSize: '0.9rem', fontWeight: 700, color: '#0f172a', marginBottom: '0.75rem', display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
+              <BookOpen size={16} style={{ color: '#2563eb' }} />
+              Developer &amp; Architecture
+            </h4>
+            <p style={{ fontSize: '0.825rem', color: '#64748b', lineHeight: 1.6, marginBottom: '0.5rem' }}>
+              Engineered by a Computer Engineering student (ZHCET, AMU) as a full-stack portfolio system featuring Node.js, Express, React, and transparent rule-based eligibility evaluation.
+            </p>
+            <span style={{ fontSize: '0.75rem', color: '#94a3b8' }}>
+              Current academic cycle: 2026-27
+            </span>
           </div>
         </div>
 
-        <div className="footer-bottom">
-          <div className="footer-copyright">
-            <span>&copy; {new Date().getFullYear()} Mohammad Arif Khan. Designed under the MARK brand.</span>
-          </div>
-
-          <button
-            type="button"
-            className="footer-back-to-top"
-            onClick={scrollToTop}
-            aria-label="Back to top of page"
-          >
-            <span>Back to top</span>
-            <ArrowUp size={16} aria-hidden="true" />
-          </button>
+        {/* Bottom bar */}
+        <div
+          style={{
+            borderTop: '1px solid #f1f5f9',
+            paddingTop: '1.25rem',
+            display: 'flex',
+            flexWrap: 'wrap',
+            alignItems: 'center',
+            justifyContent: 'space-between',
+            fontSize: '0.8rem',
+            color: '#94a3b8'
+          }}
+        >
+          <span>&copy; {new Date().getFullYear()} OpportunityDesk. Open student utility platform.</span>
+          <span>Designed with light-theme contrast, clarity, and verifiable citations.</span>
         </div>
       </div>
     </footer>
   );
-};
+}

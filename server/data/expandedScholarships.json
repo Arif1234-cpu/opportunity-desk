@@ -1,0 +1,1186 @@
+[
+  {
+    "id": "up-postmatric-scholarship-general-obc",
+    "name": "Uttar Pradesh Postmatric Scholarship & Fee Reimbursement Scheme (General & OBC)",
+    "provider": "Social Welfare & Backward Classes Welfare Departments, Government of Uttar Pradesh",
+    "category": "Uttar Pradesh State Schemes",
+    "awardType": "scholarship_grant",
+    "institutionEligibility": "All universities and recognized higher education colleges in UP (including AMU) & approved institutions outside UP",
+    "studyLevel": "Postmatric: Class 11, 12, ITI, Diploma, B.Tech, MBBS, B.Sc, BA, B.Com, MA, M.Sc, M.Tech, Ph.D",
+    "academicYearRestriction": "Fresh admissions & annual renewals for regular academic year",
+    "domicileGeography": "Uttar Pradesh domicile mandatory",
+    "marksMeritRule": "Passing marks in qualifying examination; minimum 75% biometric/academic attendance",
+    "incomeNeedRule": "Annual family income not exceeding ₹2,00,000 from all sources",
+    "otherCriteriaExclusions": "Candidate must have valid UP Domicile Certificate, Income Certificate, and Aadhaar linked to active bank account. AMU students submit counter-signed forms to AMU DSW office.",
+    "awardBenefit": "Full non-refundable college tuition fee reimbursement + monthly maintenance allowance (Up to ₹50,000+ per year for B.Tech/MBBS)",
+    "applicationMethod": "Step 1: Complete online registration and form on official portal (scholarship.up.gov.in) with DigiLocker authentication. Step 2: Take the final printout and submit hardcopy along with all self-attested documents to the AMU DSW office / Faculty Dean within 3–7 days of online submission.",
+    "sourceCycle": "Annual State Cycle",
+    "timelineWindow": "Annual Cycle (Typically July – December)",
+    "deadlineInSource": "Established annually in official UP Samasarni",
+    "currentStatus": "Annual Cycle (July – Dec)",
+    "dataQualityNextAction": "Official UP Government Portal guidelines. Master calendar updated each July/August on scholarship.up.gov.in.",
+    "evidenceType": "Official Uttar Pradesh Government Portal Guidelines",
+    "officialUrl": "https://scholarship.up.gov.in",
+    "lastVerifiedDate": "2026-10-25",
+    "isHistorical": false,
+    "isCurrentCycleVerified": true,
+    "parsedCriteria": {
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "maxIncome": 200000,
+      "socialCategories": [
+        "General",
+        "OBC"
+      ],
+      "courses": [
+        "Class XI",
+        "Class XII",
+        "Diploma",
+        "Undergraduate",
+        "B.Tech",
+        "MBBS",
+        "Postgraduate",
+        "Degree"
+      ],
+      "studyYears": [
+        "Any"
+      ]
+    },
+    "submissionType": "online_portal",
+    "submissionModeLabel": "Online Portal (scholarship.up.gov.in) + Hardcopy to AMU DSW",
+    "keyMilestones": [
+      {
+        "title": "Online Portal Opens for Registrations",
+        "date": "Usually July / August annually"
+      },
+      {
+        "title": "Student Online Application Submission Window",
+        "date": "Typically through Autumn / Early Winter"
+      },
+      {
+        "title": "Hardcopy Printout Submission to AMU DSW / College",
+        "date": "Within 3 to 7 days of online submission"
+      },
+      {
+        "title": "Institutional Online Verification & Forwarding",
+        "date": "Winter (per State timetable)"
+      },
+      {
+        "title": "Correction Window (Truti Sanshodhan)",
+        "date": "Announced post-scrutiny"
+      },
+      {
+        "title": "PFMS / Aadhaar DBT Bank Disbursal",
+        "date": "Spring (in phased cycles)"
+      }
+    ],
+    "prerequisites": "Mandatory DigiLocker KYC verification, active bank account seeded with Aadhaar on NPCI mapper, and valid UP Domicile & Income certificates.",
+    "cycleType": "Annual Recurring Scheme"
+  },
+  {
+    "id": "up-postmatric-scholarship-minority",
+    "name": "Uttar Pradesh Postmatric Scholarship & Fee Reimbursement Scheme for Minorities",
+    "provider": "Minority Welfare Department, Government of Uttar Pradesh",
+    "category": "Uttar Pradesh State Schemes",
+    "awardType": "scholarship_grant",
+    "institutionEligibility": "Universities and recognized colleges in UP (including AMU)",
+    "studyLevel": "Postmatric: Diploma, Undergraduate (B.Tech, MBBS, BA, BSc, etc.) and Postgraduate",
+    "academicYearRestriction": "Fresh admissions and ongoing annual renewal",
+    "domicileGeography": "Uttar Pradesh domicile mandatory",
+    "marksMeritRule": "Passing academic performance with minimum 75% attendance",
+    "incomeNeedRule": "Annual family income not exceeding ₹2,00,000 from all sources",
+    "otherCriteriaExclusions": "Candidate must belong to notified religious minority communities (Muslim, Christian, Sikh, Buddhist, Jain, Parsi) with valid UP domicile.",
+    "awardBenefit": "Complete non-refundable tuition fee reimbursement as approved by university + maintenance stipend",
+    "applicationMethod": "Step 1: Complete online registration and form on official portal (scholarship.up.gov.in) with DigiLocker authentication. Step 2: Take the final printout and submit hardcopy along with all self-attested documents to the AMU DSW office / Faculty Dean within 3–7 days of online submission.",
+    "sourceCycle": "Annual State Cycle",
+    "timelineWindow": "Annual Cycle (Typically July – December)",
+    "deadlineInSource": "Established annually in official UP Samasarni",
+    "currentStatus": "Annual Cycle (July – Dec)",
+    "dataQualityNextAction": "Dedicated UP minority welfare portal window on scholarship.up.gov.in.",
+    "evidenceType": "Official Government Portal Guidelines",
+    "officialUrl": "https://scholarship.up.gov.in",
+    "lastVerifiedDate": "2026-10-25",
+    "isHistorical": false,
+    "isCurrentCycleVerified": true,
+    "parsedCriteria": {
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "maxIncome": 200000,
+      "religion": "Minority",
+      "courses": [
+        "Class XI",
+        "Class XII",
+        "Diploma",
+        "Undergraduate",
+        "B.Tech",
+        "MBBS",
+        "Postgraduate",
+        "Degree"
+      ],
+      "studyYears": [
+        "Any"
+      ]
+    },
+    "submissionType": "online_portal",
+    "submissionModeLabel": "Online Portal (scholarship.up.gov.in) + Hardcopy to AMU DSW",
+    "keyMilestones": [
+      {
+        "title": "Online Portal Opens for Registrations",
+        "date": "Usually July / August annually"
+      },
+      {
+        "title": "Student Online Application Submission Window",
+        "date": "Typically through Autumn / Early Winter"
+      },
+      {
+        "title": "Hardcopy Printout Submission to AMU DSW / College",
+        "date": "Within 3 to 7 days of online submission"
+      },
+      {
+        "title": "Institutional Online Verification & Forwarding",
+        "date": "Winter (per State timetable)"
+      },
+      {
+        "title": "Correction Window (Truti Sanshodhan)",
+        "date": "Announced post-scrutiny"
+      },
+      {
+        "title": "PFMS / Aadhaar DBT Bank Disbursal",
+        "date": "Spring (in phased cycles)"
+      }
+    ],
+    "prerequisites": "Mandatory DigiLocker KYC verification, active bank account seeded with Aadhaar on NPCI mapper, and valid UP Domicile & Income certificates.",
+    "cycleType": "Annual Recurring Scheme"
+  },
+  {
+    "id": "up-postmatric-scholarship-sc-st",
+    "name": "Uttar Pradesh Postmatric Scholarship & 100% Fee Reimbursement (SC / ST)",
+    "provider": "Social Welfare Department, Government of Uttar Pradesh",
+    "category": "Uttar Pradesh State Schemes",
+    "awardType": "scholarship_grant",
+    "institutionEligibility": "All recognized universities and technical institutes across Uttar Pradesh",
+    "studyLevel": "Postmatric: Intermediate, Diploma, UG, PG, and Professional Degree Courses",
+    "academicYearRestriction": "Fresh & Renewal students",
+    "domicileGeography": "Uttar Pradesh domicile mandatory",
+    "marksMeritRule": "Passing grade in previous academic year",
+    "incomeNeedRule": "Annual family income ceiling up to ₹2,50,000",
+    "otherCriteriaExclusions": "Candidate must belong to Scheduled Caste (SC) or Scheduled Tribe (ST) communities of Uttar Pradesh.",
+    "awardBenefit": "100% full non-refundable tuition fee waiver/reimbursement + monthly hostel and day scholar maintenance allowance",
+    "applicationMethod": "Step 1: Complete online registration and form on official portal (scholarship.up.gov.in) with DigiLocker authentication. Step 2: Take the final printout and submit hardcopy along with all self-attested documents to the AMU DSW office / Faculty Dean within 3–7 days of online submission.",
+    "sourceCycle": "Annual State Cycle",
+    "timelineWindow": "Annual Cycle (Typically July – December)",
+    "deadlineInSource": "Established annually in official UP Samasarni",
+    "currentStatus": "Annual Cycle (July – Dec)",
+    "dataQualityNextAction": "Flagship UP state welfare scheme with higher income ceiling (₹2.5L) for SC/ST students.",
+    "evidenceType": "Official Uttar Pradesh Government Portal",
+    "officialUrl": "https://scholarship.up.gov.in",
+    "lastVerifiedDate": "2026-10-25",
+    "isHistorical": false,
+    "isCurrentCycleVerified": true,
+    "parsedCriteria": {
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "maxIncome": 250000,
+      "socialCategories": [
+        "SC",
+        "ST"
+      ],
+      "courses": [
+        "Class XI",
+        "Class XII",
+        "Diploma",
+        "Undergraduate",
+        "B.Tech",
+        "MBBS",
+        "Postgraduate",
+        "Degree"
+      ],
+      "studyYears": [
+        "Any"
+      ]
+    },
+    "submissionType": "online_portal",
+    "submissionModeLabel": "Online Portal (scholarship.up.gov.in) + Hardcopy to AMU DSW",
+    "keyMilestones": [
+      {
+        "title": "Online Portal Opens for Registrations",
+        "date": "Usually July / August annually"
+      },
+      {
+        "title": "Student Online Application Submission Window",
+        "date": "Typically through Autumn / Early Winter"
+      },
+      {
+        "title": "Hardcopy Printout Submission to AMU DSW / College",
+        "date": "Within 3 to 7 days of online submission"
+      },
+      {
+        "title": "Institutional Online Verification & Forwarding",
+        "date": "Winter (per State timetable)"
+      },
+      {
+        "title": "Correction Window (Truti Sanshodhan)",
+        "date": "Announced post-scrutiny"
+      },
+      {
+        "title": "PFMS / Aadhaar DBT Bank Disbursal",
+        "date": "Spring (in phased cycles)"
+      }
+    ],
+    "prerequisites": "Mandatory DigiLocker KYC verification, active bank account seeded with Aadhaar on NPCI mapper, and valid UP Domicile & Income certificates.",
+    "cycleType": "Annual Recurring Scheme"
+  },
+  {
+    "id": "nsp-post-matric-scholarship-minorities",
+    "name": "Post Matric Scholarships Scheme for Minorities (NSP)",
+    "provider": "Ministry of Minority Affairs, Government of India",
+    "category": "National / Central Government (NSP)",
+    "awardType": "scholarship_grant",
+    "institutionEligibility": "All government and recognized higher educational institutions and universities across India",
+    "studyLevel": "Class XI, XII, UG, PG, M.Phil, Ph.D, and technical/vocational courses",
+    "academicYearRestriction": "Fresh or Renewal for current academic cycle",
+    "domicileGeography": "All States/UTs in India",
+    "marksMeritRule": "Minimum 50% marks in previous final examination",
+    "incomeNeedRule": "Annual family income from all sources not exceeding ₹2,00,000",
+    "otherCriteriaExclusions": "Must belong to notified minority communities (Muslim, Christian, Sikh, Buddhist, Jain, Parsi). 30% earmarked for female students. Cannot combine with duplicate central/state scholarship.",
+    "awardBenefit": "Tuition and admission fee coverage + maintenance allowance (Disbursed directly via DBT)",
+    "applicationMethod": "Step 1: Download NSP OTR App and generate mandatory 14-digit OTR number using Aadhaar FaceRD. Step 2: Log into scholarships.gov.in, fill the application form, upload documents, and submit online. Step 3: College INO verifies and forwards the online record to State/Ministry.",
+    "sourceCycle": "Annual National Cycle",
+    "timelineWindow": "Annual Cycle (Typically August – November)",
+    "deadlineInSource": "Established annually on National Scholarship Portal",
+    "currentStatus": "Annual Cycle (Aug – Nov)",
+    "dataQualityNextAction": "Official guidelines published on National Scholarship Portal (NSP). Applications open annually in August.",
+    "evidenceType": "Official Government Scheme Guidelines",
+    "officialUrl": "https://scholarships.gov.in",
+    "lastVerifiedDate": "2026-10-25",
+    "isHistorical": false,
+    "isCurrentCycleVerified": true,
+    "parsedCriteria": {
+      "minMarksPercent": 50,
+      "maxIncome": 200000,
+      "minorityOnly": true,
+      "courses": [
+        "Class XI",
+        "Class XII",
+        "Undergraduate",
+        "Postgraduate",
+        "B.Tech",
+        "Degree",
+        "Diploma",
+        "Ph.D"
+      ],
+      "studyYears": [
+        "Any"
+      ]
+    },
+    "submissionType": "online_portal",
+    "submissionModeLabel": "Online Portal (scholarships.gov.in) with OTR",
+    "keyMilestones": [
+      {
+        "title": "14-digit One-Time Registration (OTR)",
+        "date": "Mandatory via NSP OTR App using Aadhaar FaceRD"
+      },
+      {
+        "title": "Fresh & Renewal Application Online Window",
+        "date": "Opens annually in August"
+      },
+      {
+        "title": "Institute Level Verification (Level 1 / INO)",
+        "date": "Scheduled following application closing"
+      },
+      {
+        "title": "State/District Level Verification (Level 2 / SNO/DNO)",
+        "date": "Late winter"
+      },
+      {
+        "title": "PFMS Validation & Direct DBT Bank Credit",
+        "date": "Spring"
+      }
+    ],
+    "prerequisites": "Mandatory 14-digit OTR generated via NSP OTR App using Aadhaar FaceRD, and active bank account seeded with Aadhaar on NPCI mapper.",
+    "cycleType": "Annual Recurring Scheme"
+  },
+  {
+    "id": "nsp-central-sector-scheme-college-university",
+    "name": "Central Sector Scheme of Scholarship for College and University Students (PM-USP)",
+    "provider": "Department of Higher Education, Ministry of Education, Government of India",
+    "category": "National / Central Government (NSP)",
+    "awardType": "scholarship_grant",
+    "institutionEligibility": "Recognized colleges and universities approved by UGC / AICTE / NMC",
+    "studyLevel": "Regular undergraduate and postgraduate degree courses across all faculties",
+    "academicYearRestriction": "First year entrants for fresh awards; annual renewal based on 50% marks and 75% attendance",
+    "domicileGeography": "All States/UTs in India",
+    "marksMeritRule": "Above 80th percentile of successful candidates in respective Class 12 Board Examination",
+    "incomeNeedRule": "Gross family annual income not exceeding ₹4,50,000",
+    "otherCriteriaExclusions": "Must pursue regular degree course (distance/correspondence excluded). Disbursed directly through PFMS/DBT.",
+    "awardBenefit": "₹12,000 per annum at graduation level (3 years); ₹20,000 per annum at postgraduate level (Up to 5 years for B.Tech/MBBS)",
+    "applicationMethod": "Step 1: Download NSP OTR App and generate mandatory 14-digit OTR number using Aadhaar FaceRD. Step 2: Log into scholarships.gov.in, fill the application form, upload documents, and submit online. Step 3: College INO verifies and forwards the online record to State/Ministry.",
+    "sourceCycle": "Annual National Cycle",
+    "timelineWindow": "Annual Cycle (Typically August – November)",
+    "deadlineInSource": "Established annually on National Scholarship Portal",
+    "currentStatus": "Annual Cycle (Aug – Nov)",
+    "dataQualityNextAction": "State board cut-off percentile lists published annually by Higher Education Department.",
+    "evidenceType": "Official Government Scheme Guidelines",
+    "officialUrl": "https://scholarships.gov.in",
+    "lastVerifiedDate": "2026-10-25",
+    "isHistorical": false,
+    "isCurrentCycleVerified": true,
+    "parsedCriteria": {
+      "minMarksPercent": 80,
+      "maxIncome": 450000,
+      "studyYears": [
+        "1st Year"
+      ],
+      "courses": [
+        "Undergraduate",
+        "B.Tech",
+        "Degree",
+        "MBBS",
+        "Postgraduate"
+      ]
+    },
+    "submissionType": "online_portal",
+    "submissionModeLabel": "Online Portal (scholarships.gov.in) with OTR",
+    "keyMilestones": [
+      {
+        "title": "14-digit One-Time Registration (OTR)",
+        "date": "Mandatory via NSP OTR App using Aadhaar FaceRD"
+      },
+      {
+        "title": "Fresh & Renewal Application Online Window",
+        "date": "Opens annually in August"
+      },
+      {
+        "title": "Institute Level Verification (Level 1 / INO)",
+        "date": "Scheduled following application closing"
+      },
+      {
+        "title": "State/District Level Verification (Level 2 / SNO/DNO)",
+        "date": "Late winter"
+      },
+      {
+        "title": "PFMS Validation & Direct DBT Bank Credit",
+        "date": "Spring"
+      }
+    ],
+    "prerequisites": "Mandatory 14-digit OTR generated via NSP OTR App using Aadhaar FaceRD, and active bank account seeded with Aadhaar on NPCI mapper.",
+    "cycleType": "Annual Recurring Scheme"
+  },
+  {
+    "id": "aicte-pragati-scholarship-girls",
+    "name": "AICTE Pragati Scholarship Scheme for Girl Students (Degree / Diploma)",
+    "provider": "All India Council for Technical Education (AICTE), Ministry of Education",
+    "category": "National / Technical Education",
+    "awardType": "scholarship_grant",
+    "institutionEligibility": "AICTE-approved technical institutions and universities across India",
+    "studyLevel": "First year Degree engineering/technology courses (or 2nd year through Lateral Entry)",
+    "academicYearRestriction": "Admitted in 1st year of degree or 2nd year lateral entry in current academic year",
+    "domicileGeography": "Pan India",
+    "marksMeritRule": "Admission through centralized merit quota / entrance examination in AICTE institution",
+    "incomeNeedRule": "Annual family income not exceeding ₹8,00,000",
+    "otherCriteriaExclusions": "Exclusively for girl students. Maximum two girl children per family eligible.",
+    "awardBenefit": "₹50,000 per annum for every year of study towards college tuition, laptop, books, and equipment",
+    "applicationMethod": "Step 1: Download NSP OTR App and generate mandatory 14-digit OTR number using Aadhaar FaceRD. Step 2: Log into scholarships.gov.in, fill the application form, upload documents, and submit online. Step 3: College INO verifies and forwards the online record to State/Ministry.",
+    "sourceCycle": "Annual National Cycle",
+    "timelineWindow": "Annual Cycle (Typically August – November)",
+    "deadlineInSource": "Established annually on National Scholarship Portal",
+    "currentStatus": "Annual Cycle (Aug – Nov)",
+    "dataQualityNextAction": "Flagship central technical scheme benefiting 10,000+ female engineering scholars annually.",
+    "evidenceType": "Official AICTE Guidelines",
+    "officialUrl": "https://scholarships.gov.in",
+    "lastVerifiedDate": "2026-10-25",
+    "isHistorical": false,
+    "isCurrentCycleVerified": true,
+    "parsedCriteria": {
+      "gender": "Female",
+      "courses": [
+        "BE",
+        "B.Tech",
+        "Engineering",
+        "Technology",
+        "Pharmacy",
+        "Architecture"
+      ],
+      "studyYears": [
+        "1st Year",
+        "2nd Year"
+      ],
+      "maxIncome": 800000
+    },
+    "submissionType": "online_portal",
+    "submissionModeLabel": "Online Portal (scholarships.gov.in) with OTR",
+    "keyMilestones": [
+      {
+        "title": "14-digit One-Time Registration (OTR)",
+        "date": "Mandatory via NSP OTR App using Aadhaar FaceRD"
+      },
+      {
+        "title": "Fresh & Renewal Application Online Window",
+        "date": "Opens annually in August"
+      },
+      {
+        "title": "Institute Level Verification (Level 1 / INO)",
+        "date": "Scheduled following application closing"
+      },
+      {
+        "title": "State/District Level Verification (Level 2 / SNO/DNO)",
+        "date": "Late winter"
+      },
+      {
+        "title": "PFMS Validation & Direct DBT Bank Credit",
+        "date": "Spring"
+      }
+    ],
+    "prerequisites": "Mandatory 14-digit OTR generated via NSP OTR App using Aadhaar FaceRD, and active bank account seeded with Aadhaar on NPCI mapper.",
+    "cycleType": "Annual Recurring Scheme"
+  },
+  {
+    "id": "aicte-saksham-scholarship",
+    "name": "AICTE Saksham Scholarship Scheme for Specially-Abled Students",
+    "provider": "All India Council for Technical Education (AICTE)",
+    "category": "National / Technical Education",
+    "awardType": "scholarship_grant",
+    "institutionEligibility": "AICTE approved technical institutions across India",
+    "studyLevel": "First year Degree engineering / technical courses (or 2nd year lateral entry)",
+    "academicYearRestriction": "Admitted to 1st year degree or 2nd year lateral entry",
+    "domicileGeography": "Pan India",
+    "marksMeritRule": "Admission through recognized merit counseling",
+    "incomeNeedRule": "Annual family income not exceeding ₹8,00,000",
+    "otherCriteriaExclusions": "Student must have disability of not less than 40% certified by competent medical authority.",
+    "awardBenefit": "₹50,000 per annum for each year of study towards tuition fees and equipment",
+    "applicationMethod": "Step 1: Download NSP OTR App and generate mandatory 14-digit OTR number using Aadhaar FaceRD. Step 2: Log into scholarships.gov.in, fill the application form, upload documents, and submit online. Step 3: College INO verifies and forwards the online record to State/Ministry.",
+    "sourceCycle": "Annual National Cycle",
+    "timelineWindow": "Annual Cycle (Typically August – November)",
+    "deadlineInSource": "Established annually on National Scholarship Portal",
+    "currentStatus": "Annual Cycle (Aug – Nov)",
+    "dataQualityNextAction": "Dedicated scheme supporting specially-abled students pursuing professional degrees.",
+    "evidenceType": "Official AICTE Circular",
+    "officialUrl": "https://scholarships.gov.in",
+    "lastVerifiedDate": "2026-10-25",
+    "isHistorical": false,
+    "isCurrentCycleVerified": true,
+    "parsedCriteria": {
+      "courses": [
+        "BE",
+        "B.Tech",
+        "Engineering",
+        "Diploma"
+      ],
+      "studyYears": [
+        "1st Year",
+        "2nd Year"
+      ],
+      "maxIncome": 800000
+    },
+    "submissionType": "online_portal",
+    "submissionModeLabel": "Online Portal (scholarships.gov.in) with OTR",
+    "keyMilestones": [
+      {
+        "title": "14-digit One-Time Registration (OTR)",
+        "date": "Mandatory via NSP OTR App using Aadhaar FaceRD"
+      },
+      {
+        "title": "Fresh & Renewal Application Online Window",
+        "date": "Opens annually in August"
+      },
+      {
+        "title": "Institute Level Verification (Level 1 / INO)",
+        "date": "Scheduled following application closing"
+      },
+      {
+        "title": "State/District Level Verification (Level 2 / SNO/DNO)",
+        "date": "Late winter"
+      },
+      {
+        "title": "PFMS Validation & Direct DBT Bank Credit",
+        "date": "Spring"
+      }
+    ],
+    "prerequisites": "Mandatory 14-digit OTR generated via NSP OTR App using Aadhaar FaceRD, and active bank account seeded with Aadhaar on NPCI mapper.",
+    "cycleType": "Annual Recurring Scheme"
+  },
+  {
+    "id": "pmss-central-armed-police-forces",
+    "name": "Prime Minister's Scholarship Scheme (PMSS) for CAPFs & Assam Rifles",
+    "provider": "Welfare & Rehabilitation Board (WARB), Ministry of Home Affairs, Government of India",
+    "category": "National / Central Government (NSP)",
+    "awardType": "scholarship_grant",
+    "institutionEligibility": "All recognized engineering, medical, dental, and professional colleges in India",
+    "studyLevel": "First year professional degree: BE, B.Tech, MBBS, BDS, B.Pharm, B.Sc Nursing, MCA, MBA",
+    "academicYearRestriction": "First year admission in professional degree",
+    "domicileGeography": "All India",
+    "marksMeritRule": "Minimum 60% marks in Class 12 / Diploma examination",
+    "incomeNeedRule": "Dependent children and widows of deceased/ex-CAPF & Assam Rifles personnel",
+    "otherCriteriaExclusions": "Category-wise prioritization based on service, gallantry, and operational disability.",
+    "awardBenefit": "₹36,000 per annum for girls (₹3,000/mo) and ₹30,000 per annum for boys (₹2,500/mo) throughout course duration",
+    "applicationMethod": "Step 1: Download NSP OTR App and generate mandatory 14-digit OTR number using Aadhaar FaceRD. Step 2: Log into scholarships.gov.in, fill the application form, upload documents, and submit online. Step 3: College INO verifies and forwards the online record to State/Ministry.",
+    "sourceCycle": "Annual National Cycle",
+    "timelineWindow": "Annual Cycle (Typically August – November)",
+    "deadlineInSource": "Established annually on National Scholarship Portal",
+    "currentStatus": "Annual Cycle (Aug – Nov)",
+    "dataQualityNextAction": "Official MHA guidelines on NSP portal under WARB Ministry of Home Affairs section.",
+    "evidenceType": "Official Government Portal Guidelines",
+    "officialUrl": "https://scholarships.gov.in",
+    "lastVerifiedDate": "2026-10-25",
+    "isHistorical": false,
+    "isCurrentCycleVerified": true,
+    "parsedCriteria": {
+      "courses": [
+        "BE",
+        "B.Tech",
+        "MBBS",
+        "BDS",
+        "MCA",
+        "MBA"
+      ],
+      "studyYears": [
+        "1st Year"
+      ],
+      "minMarksPercent": 60
+    },
+    "submissionType": "online_portal",
+    "submissionModeLabel": "Online Portal (scholarships.gov.in) with OTR",
+    "keyMilestones": [
+      {
+        "title": "14-digit One-Time Registration (OTR)",
+        "date": "Mandatory via NSP OTR App using Aadhaar FaceRD"
+      },
+      {
+        "title": "Fresh & Renewal Application Online Window",
+        "date": "Opens annually in August"
+      },
+      {
+        "title": "Institute Level Verification (Level 1 / INO)",
+        "date": "Scheduled following application closing"
+      },
+      {
+        "title": "State/District Level Verification (Level 2 / SNO/DNO)",
+        "date": "Late winter"
+      },
+      {
+        "title": "PFMS Validation & Direct DBT Bank Credit",
+        "date": "Spring"
+      }
+    ],
+    "prerequisites": "Mandatory 14-digit OTR generated via NSP OTR App using Aadhaar FaceRD, and active bank account seeded with Aadhaar on NPCI mapper.",
+    "cycleType": "Annual Recurring Scheme"
+  },
+  {
+    "id": "ishan-uday-special-scholarship",
+    "name": "Ishan Uday Special Scholarship Scheme for North Eastern Region (NER)",
+    "provider": "University Grants Commission (UGC), Ministry of Education, Government of India",
+    "category": "National / Central Government (NSP)",
+    "awardType": "scholarship_grant",
+    "institutionEligibility": "Recognized colleges and universities throughout India (including Central Universities such as AMU)",
+    "studyLevel": "First year of general or professional degree courses",
+    "academicYearRestriction": "Admitted in 1st year of graduation in current academic session",
+    "domicileGeography": "Permanent domicile of North Eastern States (Assam, Meghalaya, Manipur, Mizoram, Tripura, Nagaland, Arunachal Pradesh, Sikkim)",
+    "marksMeritRule": "Admission to recognized degree course through merit",
+    "incomeNeedRule": "Gross family annual income not exceeding ₹4,50,000",
+    "otherCriteriaExclusions": "10,000 fresh scholarships awarded annually to students from the North East studying in India.",
+    "awardBenefit": "₹93,600 per annum (₹7,800/month) for Technical, Medical, and Professional degrees; ₹64,800/yr for general degrees",
+    "applicationMethod": "Step 1: Download NSP OTR App and generate mandatory 14-digit OTR number using Aadhaar FaceRD. Step 2: Log into scholarships.gov.in, fill the application form, upload documents, and submit online. Step 3: College INO verifies and forwards the online record to State/Ministry.",
+    "sourceCycle": "Annual National Cycle",
+    "timelineWindow": "Annual Cycle (Typically August – November)",
+    "deadlineInSource": "Established annually on National Scholarship Portal",
+    "currentStatus": "Annual Cycle (Aug – Nov)",
+    "dataQualityNextAction": "UGC national scheme ensuring higher educational access for North Eastern students.",
+    "evidenceType": "Official UGC Guidelines",
+    "officialUrl": "https://scholarships.gov.in",
+    "lastVerifiedDate": "2026-10-25",
+    "isHistorical": false,
+    "isCurrentCycleVerified": true,
+    "parsedCriteria": {
+      "maxIncome": 450000,
+      "studyYears": [
+        "1st Year"
+      ],
+      "courses": [
+        "B.Tech",
+        "MBBS",
+        "Undergraduate",
+        "Degree"
+      ]
+    },
+    "submissionType": "online_portal",
+    "submissionModeLabel": "Online Portal (scholarships.gov.in) with OTR",
+    "keyMilestones": [
+      {
+        "title": "14-digit One-Time Registration (OTR)",
+        "date": "Mandatory via NSP OTR App using Aadhaar FaceRD"
+      },
+      {
+        "title": "Fresh & Renewal Application Online Window",
+        "date": "Opens annually in August"
+      },
+      {
+        "title": "Institute Level Verification (Level 1 / INO)",
+        "date": "Scheduled following application closing"
+      },
+      {
+        "title": "State/District Level Verification (Level 2 / SNO/DNO)",
+        "date": "Late winter"
+      },
+      {
+        "title": "PFMS Validation & Direct DBT Bank Credit",
+        "date": "Spring"
+      }
+    ],
+    "prerequisites": "Mandatory 14-digit OTR generated via NSP OTR App using Aadhaar FaceRD, and active bank account seeded with Aadhaar on NPCI mapper.",
+    "cycleType": "Annual Recurring Scheme"
+  },
+  {
+    "id": "amu-students-aid-fund-dsw",
+    "name": "AMU Students' Aid Fund (SAF) / Financial Relief",
+    "provider": "Office of the Dean Students' Welfare (DSW), Aligarh Muslim University",
+    "category": "AMU-specific; merit-cum-need",
+    "awardType": "scholarship_grant",
+    "institutionEligibility": "Bonafide enrolled regular students of Aligarh Muslim University",
+    "studyLevel": "All regular courses at AMU (Diploma, B.Tech, MBBS, B.Sc, BA, MA, M.Sc, etc.)",
+    "academicYearRestriction": "Regular registered students with valid AMU enrolment number and hall allocation",
+    "domicileGeography": "All enrolled AMU students",
+    "marksMeritRule": "Good academic standing without pending disciplinary record",
+    "incomeNeedRule": "Economically disadvantaged students requiring tuition and dining hall fee support",
+    "otherCriteriaExclusions": "Financial aid granted to students who cannot afford university tuition fees, dining hall mess bills, or examination fees. Recommended by Provost/Chairperson.",
+    "awardBenefit": "Direct financial aid towards university tuition fees, examination charges, or dining hall mess subsidy",
+    "applicationMethod": "Obtain the prescribed Students' Aid Fund proforma from the Provost's office or DSW office. Submit the filled form with recommendations from your Hall Provost / Department Chairperson to the Office of the Dean Students' Welfare (DSW), AMU Aligarh.",
+    "sourceCycle": "Annual Academic Session",
+    "timelineWindow": "Semester-wise Cycles (Autumn & Spring circulars)",
+    "deadlineInSource": "Issued semester-wise via DSW notification circular",
+    "currentStatus": "Semester-wise Cycles",
+    "dataQualityNextAction": "University Statute welfare fund administered directly by Dean Students' Welfare (DSW), AMU Aligarh.",
+    "evidenceType": "AMU University Welfare Statute",
+    "officialUrl": null,
+    "lastVerifiedDate": "2026-10-25",
+    "isHistorical": false,
+    "isCurrentCycleVerified": true,
+    "parsedCriteria": {
+      "institutions": [
+        "Aligarh Muslim University"
+      ],
+      "courses": [
+        "Undergraduate",
+        "B.Tech",
+        "Postgraduate",
+        "Diploma",
+        "School"
+      ],
+      "requiresIncomeCert": true
+    },
+    "submissionType": "offline_physical",
+    "submissionModeLabel": "Offline Physical Form (DSW Office, AMU)",
+    "submissionInstructions": {
+      "mode": "Offline Physical Submission",
+      "office": "Office of Dean Students' Welfare (DSW), AMU Aligarh",
+      "documentsRequired": [
+        "Prescribed DSW application proforma",
+        "Recommendation from Hall Provost / Department Chairperson",
+        "Current semester fee receipt / hall mess bill",
+        "Family income certificate"
+      ]
+    },
+    "cycleType": "Semester-wise Welfare Scheme"
+  },
+  {
+    "id": "sir-syed-global-scholar-award-ssgsa",
+    "name": "Sir Syed Global Scholar Award (SSGSA)",
+    "provider": "Sir Syed Education Society of North America / SSGSA Team",
+    "category": "AMU-specific; Higher Education Mentorship Grant",
+    "awardType": "scholarship_grant",
+    "institutionEligibility": "Current students and alumni of Aligarh Muslim University",
+    "studyLevel": "Final year undergraduate, postgraduate students, or recent graduates seeking international MS/Ph.D",
+    "academicYearRestriction": "Graduating students or alumni applying for Fall/Spring international university admissions",
+    "domicileGeography": "AMU students / alumni",
+    "marksMeritRule": "Strong academic record, research aptitude, and leadership potential",
+    "incomeNeedRule": "Financial need considered alongside academic excellence",
+    "otherCriteriaExclusions": "Rigorous competitive selection comprising application review, statement of purpose evaluation, and technical interviews.",
+    "awardBenefit": "Full financial funding for standardized tests (GRE/TOEFL/IELTS), international application fees, plus comprehensive 1-on-1 global mentorship",
+    "applicationMethod": "Online application portal on official SSGSA website (ssgsa.us)",
+    "sourceCycle": "Annual Cycle",
+    "timelineWindow": "Annual Cycle (Typically March – May)",
+    "deadlineInSource": "Mid-May annually",
+    "currentStatus": "Annual Cycle (March – May)",
+    "dataQualityNextAction": "Prestigious international fellowship funded by North American AMU alumni.",
+    "evidenceType": "Official Non-Profit Organization Website",
+    "officialUrl": "https://ssgsa.us",
+    "lastVerifiedDate": "2026-10-25",
+    "isHistorical": false,
+    "isCurrentCycleVerified": true,
+    "parsedCriteria": {
+      "institutions": [
+        "Aligarh Muslim University"
+      ],
+      "studyYears": [
+        "Final Year",
+        "Alumni",
+        "Postgraduate"
+      ]
+    },
+    "submissionType": "online_portal",
+    "submissionModeLabel": "Online Portal (ssgsa.us)",
+    "keyMilestones": [
+      {
+        "title": "Online Application Opens on ssgsa.us",
+        "date": "March annually"
+      },
+      {
+        "title": "Application Submission Deadline",
+        "date": "Mid-May annually"
+      },
+      {
+        "title": "Written Review & Statement of Purpose Evaluation",
+        "date": "June"
+      },
+      {
+        "title": "Technical Interviews",
+        "date": "July"
+      },
+      {
+        "title": "Final Awardee Announcement & Mentor Allocation",
+        "date": "August"
+      }
+    ],
+    "cycleType": "Annual Recurring Scheme"
+  },
+  {
+    "id": "reliance-foundation-undergraduate-scholarships",
+    "name": "Reliance Foundation Undergraduate Scholarships",
+    "provider": "Reliance Foundation",
+    "category": "Private / Corporate Foundation",
+    "awardType": "scholarship_grant",
+    "institutionEligibility": "All recognized UGC / AICTE accredited colleges and universities across India",
+    "studyLevel": "First year full-time undergraduate degree in any stream (Engineering, Sciences, Commerce, Arts)",
+    "academicYearRestriction": "First-year students enrolled in full-time UG courses for current academic year",
+    "domicileGeography": "Resident Indian citizens",
+    "marksMeritRule": "Minimum 60% marks in Class 12 board examination + mandatory online aptitude test",
+    "incomeNeedRule": "Household income up to ₹15,00,000 (Strong preference given to income < ₹2,50,000)",
+    "otherCriteriaExclusions": "5,000 scholars selected each year based on merit-cum-means evaluation and online aptitude assessment.",
+    "awardBenefit": "Up to ₹2,00,000 over the duration of the degree programme",
+    "applicationMethod": "Online application via Reliance Foundation Scholarships portal (scholarships.reliancefoundation.org)",
+    "sourceCycle": "Annual National Cycle",
+    "timelineWindow": "Annual Cycle (Typically August – October)",
+    "deadlineInSource": "Early October annually",
+    "currentStatus": "Annual Cycle (Aug – Oct)",
+    "dataQualityNextAction": "One of India's largest private undergraduate scholarship programs (5,000 scholars yearly).",
+    "evidenceType": "Official Corporate Foundation Portal",
+    "officialUrl": "https://scholarships.reliancefoundation.org",
+    "lastVerifiedDate": "2026-10-25",
+    "isHistorical": false,
+    "isCurrentCycleVerified": true,
+    "parsedCriteria": {
+      "studyYears": [
+        "1st Year"
+      ],
+      "courses": [
+        "Undergraduate",
+        "BE",
+        "B.Tech",
+        "B.Sc",
+        "B.Com",
+        "BA",
+        "Degree"
+      ],
+      "minMarksPercent": 60,
+      "maxIncome": 1500000
+    },
+    "submissionType": "online_portal",
+    "submissionModeLabel": "Online Portal (scholarships.reliancefoundation.org)",
+    "keyMilestones": [
+      {
+        "title": "Online Registration Opens on Portal",
+        "date": "August annually"
+      },
+      {
+        "title": "Application Submission Deadline",
+        "date": "Early October annually"
+      },
+      {
+        "title": "Mandatory Online Aptitude Assessment",
+        "date": "October / November"
+      },
+      {
+        "title": "Announcement of 5,000 Selected Scholars",
+        "date": "Winter"
+      }
+    ],
+    "cycleType": "Annual Recurring Scheme"
+  },
+  {
+    "id": "foundation-for-excellence-engineering-medical",
+    "name": "Foundation for Excellence (FFE) Engineering & Medical Scholarship",
+    "provider": "Foundation for Excellence India Trust",
+    "category": "Private / Foundation Need-Based",
+    "awardType": "scholarship_grant",
+    "institutionEligibility": "Recognized engineering and medical colleges across India (including AMU ZHCET, IITs, NITs, State Engg Colleges)",
+    "studyLevel": "First year BE / B.Tech or MBBS degree courses",
+    "academicYearRestriction": "Admitted to 1st year professional degree through competitive entrance ranking (JEE Main / NEET / State CET)",
+    "domicileGeography": "All India",
+    "marksMeritRule": "Minimum 70% marks in Class 12 and qualifying entrance exam rank",
+    "incomeNeedRule": "Gross family annual income less than ₹3,00,000",
+    "otherCriteriaExclusions": "Personal home verification and mentorship provided. Applicant must not be receiving another major full-tuition grant.",
+    "awardBenefit": "₹40,000 to ₹50,000 per year until degree completion + laptop program + career mentorship",
+    "applicationMethod": "Online application via FFE website (ffe.org/scholarships/)",
+    "sourceCycle": "Annual Cycle",
+    "timelineWindow": "Annual Cycle (Typically August – December)",
+    "deadlineInSource": "31 December annually",
+    "currentStatus": "Annual Cycle (Aug – Dec)",
+    "dataQualityNextAction": "Premier foundation supporting first-generation professional students throughout their 4-5 year degrees.",
+    "evidenceType": "Official Trust Portal Guidelines",
+    "officialUrl": "https://ffe.org/scholarships/",
+    "lastVerifiedDate": "2026-10-25",
+    "isHistorical": false,
+    "isCurrentCycleVerified": true,
+    "parsedCriteria": {
+      "courses": [
+        "BE",
+        "B.Tech",
+        "Engineering",
+        "MBBS"
+      ],
+      "studyYears": [
+        "1st Year"
+      ],
+      "minMarksPercent": 70,
+      "maxIncome": 300000
+    },
+    "submissionType": "online_portal",
+    "submissionModeLabel": "Online Portal (ffe.org)",
+    "keyMilestones": [
+      {
+        "title": "Online Preliminary Application",
+        "date": "August onwards"
+      },
+      {
+        "title": "Online Application Deadline",
+        "date": "December annually"
+      },
+      {
+        "title": "FFE Facilitator Home Verification",
+        "date": "Winter"
+      },
+      {
+        "title": "Award Confirmation & Mentorship Grant",
+        "date": "Early Spring"
+      }
+    ],
+    "cycleType": "Annual Recurring Scheme"
+  },
+  {
+    "id": "tata-trusts-means-grant-higher-education",
+    "name": "Tata Trusts Means Grant for Higher Education",
+    "provider": "Tata Trusts",
+    "category": "Private / Philanthropic Trust",
+    "awardType": "scholarship_grant",
+    "institutionEligibility": "Accredited colleges and universities in India",
+    "studyLevel": "Undergraduate and Postgraduate degree courses (Special focus on Engineering, Medicine, and Healthcare)",
+    "academicYearRestriction": "Applicable for students in 2nd year onwards (Performance-based renewal)",
+    "domicileGeography": "Pan India",
+    "marksMeritRule": "Passed all previous semesters without backlogs; minimum 60% marks or equivalent CGPA",
+    "incomeNeedRule": "Total family annual income not exceeding ₹4,50,000",
+    "otherCriteriaExclusions": "Provides direct college fee assistance. Dedicated to continuing professional students.",
+    "awardBenefit": "Direct college fee grant ranging from ₹20,000 to ₹60,000 depending on fee structure",
+    "applicationMethod": "Online portal during Tata Trusts application window (tatatrusts.org)",
+    "sourceCycle": "Annual National Cycle",
+    "timelineWindow": "Annual Cycle (Typically September – November)",
+    "deadlineInSource": "November annually",
+    "currentStatus": "Annual Cycle (Sept – Nov)",
+    "dataQualityNextAction": "Check tatatrusts.org education grants page during standard autumn intake.",
+    "evidenceType": "Official Philanthropic Organization Website",
+    "officialUrl": "https://www.tatatrusts.org",
+    "lastVerifiedDate": "2026-10-25",
+    "isHistorical": false,
+    "isCurrentCycleVerified": true,
+    "parsedCriteria": {
+      "courses": [
+        "BE",
+        "B.Tech",
+        "MBBS",
+        "Postgraduate",
+        "Undergraduate"
+      ],
+      "studyYears": [
+        "2nd Year",
+        "3rd Year",
+        "4th Year"
+      ],
+      "minMarksPercent": 60,
+      "maxIncome": 450000
+    },
+    "submissionType": "online_portal",
+    "submissionModeLabel": "Online Portal (tatatrusts.org)",
+    "cycleType": "Annual Recurring Scheme"
+  },
+  {
+    "id": "infosys-foundation-stem-stars-scholarship",
+    "name": "Infosys Foundation STEM Stars Scholarship",
+    "provider": "Infosys Foundation",
+    "category": "Private / Corporate Foundation",
+    "awardType": "scholarship_grant",
+    "institutionEligibility": "NIRF accredited universities and engineering colleges across India",
+    "studyLevel": "First year undergraduate female students in STEM (Engineering, Technology, Computer Science)",
+    "academicYearRestriction": "First year female students enrolled in eligible STEM courses",
+    "domicileGeography": "Resident Indian citizens",
+    "marksMeritRule": "Minimum 75% or equivalent CGPA in Class 12 board examination",
+    "incomeNeedRule": "Annual family income less than ₹8,00,000",
+    "otherCriteriaExclusions": "Exclusively for girl students pursuing Engineering / Technology courses in recognized institutions.",
+    "awardBenefit": "Up to ₹1,00,000 per year covering college tuition fees, books, and living expenses for 4 years",
+    "applicationMethod": "Online via Infosys Foundation partner portal (Buddy4Study / Infosys portal)",
+    "sourceCycle": "Annual National Cycle",
+    "timelineWindow": "Annual Cycle (Typically July – September)",
+    "deadlineInSource": "September / October annually",
+    "currentStatus": "Annual Cycle (July – Sept)",
+    "dataQualityNextAction": "High-impact CSR grant for girl engineers in AICTE/NIRF accredited institutions.",
+    "evidenceType": "Official Corporate Foundation Announcement",
+    "officialUrl": "https://www.infosys.com/infosys-foundation",
+    "lastVerifiedDate": "2026-10-25",
+    "isHistorical": false,
+    "isCurrentCycleVerified": true,
+    "parsedCriteria": {
+      "gender": "Female",
+      "courses": [
+        "BE",
+        "B.Tech",
+        "Computer Engineering",
+        "Information Technology",
+        "STEM"
+      ],
+      "studyYears": [
+        "1st Year"
+      ],
+      "minMarksPercent": 75,
+      "maxIncome": 800000
+    },
+    "submissionType": "online_portal",
+    "submissionModeLabel": "Online CSR Portal",
+    "cycleType": "Annual Recurring Scheme"
+  },
+  {
+    "id": "hdfc-badhte-kadam-scholarship",
+    "name": "HDFC Badhte Kadam Scholarship",
+    "provider": "HDFC Bank Parivartan",
+    "category": "Private / Corporate Foundation",
+    "awardType": "scholarship_grant",
+    "institutionEligibility": "Recognized higher education institutions and universities across India",
+    "studyLevel": "General Undergraduate (BA, B.Sc, B.Com) and Professional Degree (B.Tech, MBBS, etc.)",
+    "academicYearRestriction": "Enrolled regular undergraduate students",
+    "domicileGeography": "All India",
+    "marksMeritRule": "Minimum 60% marks in previous examination",
+    "incomeNeedRule": "Annual family income from all sources not exceeding ₹6,00,000",
+    "otherCriteriaExclusions": "Special categories for crisis-affected students and girl students. Disbursed directly for tuition.",
+    "awardBenefit": "Up to ₹1,00,000 per year based on verified college fee structure",
+    "applicationMethod": "Online application through HDFC Bank CSR portal / partner platform",
+    "sourceCycle": "Annual Cycle",
+    "timelineWindow": "Annual Cycle (Typically August – October)",
+    "deadlineInSource": "October annually",
+    "currentStatus": "Annual Cycle (Aug – Oct)",
+    "dataQualityNextAction": "Annual CSR initiative by HDFC Bank supporting meritorious economically challenged youth.",
+    "evidenceType": "Official HDFC Bank CSR Guidelines",
+    "officialUrl": "https://www.hdfcbank.com",
+    "lastVerifiedDate": "2026-10-25",
+    "isHistorical": false,
+    "isCurrentCycleVerified": true,
+    "parsedCriteria": {
+      "courses": [
+        "Undergraduate",
+        "B.Tech",
+        "MBBS",
+        "B.Sc",
+        "B.Com",
+        "BA"
+      ],
+      "minMarksPercent": 60,
+      "maxIncome": 600000
+    },
+    "submissionType": "online_portal",
+    "submissionModeLabel": "Online CSR Portal",
+    "cycleType": "Annual Recurring Scheme"
+  },
+  {
+    "id": "aditya-birla-capital-scholarship",
+    "name": "Aditya Birla Capital Scholarship",
+    "provider": "Aditya Birla Capital Foundation",
+    "category": "Private / Corporate Foundation",
+    "awardType": "scholarship_grant",
+    "institutionEligibility": "Recognized colleges and universities in India",
+    "studyLevel": "Undergraduate degree courses (General & Professional)",
+    "academicYearRestriction": "All undergraduate academic years",
+    "domicileGeography": "All India",
+    "marksMeritRule": "Minimum 60% marks in previous qualifying examination",
+    "incomeNeedRule": "Annual family income not exceeding ₹6,00,000",
+    "otherCriteriaExclusions": "Financial assistance disbursed directly to support education continuity.",
+    "awardBenefit": "Up to ₹60,000 per annum towards academic fees",
+    "applicationMethod": "Online application via partner portal",
+    "sourceCycle": "Annual Cycle",
+    "timelineWindow": "Annual Cycle (Typically August – November)",
+    "deadlineInSource": "November annually",
+    "currentStatus": "Annual Cycle (Aug – Nov)",
+    "dataQualityNextAction": "Annual pan-India CSR education initiative by Aditya Birla Group.",
+    "evidenceType": "Official Corporate Foundation Announcement",
+    "officialUrl": "https://www.adityabirlacapital.com",
+    "lastVerifiedDate": "2026-10-25",
+    "isHistorical": false,
+    "isCurrentCycleVerified": true,
+    "parsedCriteria": {
+      "courses": [
+        "Undergraduate",
+        "B.Tech",
+        "B.Sc",
+        "B.Com",
+        "BA"
+      ],
+      "minMarksPercent": 60,
+      "maxIncome": 600000
+    },
+    "submissionType": "online_portal",
+    "submissionModeLabel": "Online CSR Portal",
+    "cycleType": "Annual Recurring Scheme"
+  },
+  {
+    "id": "sitaram-jindal-foundation-scholarship",
+    "name": "Sitaram Jindal Foundation Scholarship",
+    "provider": "Sitaram Jindal Foundation",
+    "category": "Private / Philanthropic Trust",
+    "awardType": "scholarship_grant",
+    "institutionEligibility": "Recognized government & aided colleges, polytechnics, and universities across India",
+    "studyLevel": "Engineering, Medicine, General Graduation (BA, BSc, BCom), Postgraduation, and Diploma",
+    "academicYearRestriction": "All continuing academic years eligible",
+    "domicileGeography": "Pan India",
+    "marksMeritRule": "Minimum 65% for boys (60% for girls) in engineering/professional courses",
+    "incomeNeedRule": "Annual family income not exceeding ₹4,00,000 (relaxed for employed parents)",
+    "otherCriteriaExclusions": "Applications accepted round the year. No strict deadline; processed as received.",
+    "awardBenefit": "₹2,500 to ₹3,200 per month (Up to ₹38,400/year for engineering and medical students)",
+    "applicationMethod": "Download the official application proforma from sitaramjindalfoundation.org. Have it signed and sealed by your college Principal or Registrar. Send the hardcopy with attested certificates via Speed Post to: The Trustee, Sitaram Jindal Foundation, Jindal Nagar, Tumkur Road, Bangalore 560073.",
+    "sourceCycle": "Round the Year",
+    "timelineWindow": "Open Round the Year (Continuous submission)",
+    "deadlineInSource": "Continuous rolling basis (No fixed cutoff date)",
+    "currentStatus": "Open Round the Year",
+    "dataQualityNextAction": "Continuous philanthropic scheme operating for over 40 years across India.",
+    "evidenceType": "Official Foundation Guidelines",
+    "officialUrl": "https://www.sitaramjindalfoundation.org",
+    "lastVerifiedDate": "2026-10-25",
+    "isHistorical": false,
+    "isCurrentCycleVerified": true,
+    "parsedCriteria": {
+      "courses": [
+        "BE",
+        "B.Tech",
+        "MBBS",
+        "Postgraduate",
+        "Undergraduate",
+        "Diploma"
+      ],
+      "minMarksPercent": 60,
+      "maxIncome": 400000
+    },
+    "submissionType": "offline_postal",
+    "submissionModeLabel": "Offline Proforma (By Speed Post to Bangalore)",
+    "keyMilestones": [
+      {
+        "title": "Download Official Form Proforma from Website",
+        "date": "Available round the year"
+      },
+      {
+        "title": "Institutional Endorsement by Principal / Registrar",
+        "date": "Any time during semester"
+      },
+      {
+        "title": "Speed Post to Bangalore Foundation Office",
+        "date": "Processed continuously upon receipt"
+      },
+      {
+        "title": "Scholarship Disbursal",
+        "date": "Quarterly batches"
+      }
+    ],
+    "cycleType": "Round the Year / Continuous"
+  },
+  {
+    "id": "santoor-womens-scholarship",
+    "name": "Santoor Women's Scholarship",
+    "provider": "Wipro Consumer Care & Wipro Cares",
+    "category": "Private / Corporate Foundation",
+    "awardType": "scholarship_grant",
+    "institutionEligibility": "Recognized government or government-aided colleges",
+    "studyLevel": "First year undergraduate degree courses (Humanities, Sciences, Commerce)",
+    "academicYearRestriction": "First year female undergraduate entrants",
+    "domicileGeography": "Resident female students in Uttar Pradesh, Andhra Pradesh, Karnataka, Telangana",
+    "marksMeritRule": "Passed Class 10 and Class 12 from government school/college",
+    "incomeNeedRule": "Economically disadvantaged background",
+    "otherCriteriaExclusions": "Exclusive to female students from disadvantaged backgrounds pursuing higher education.",
+    "awardBenefit": "₹24,000 per annum for the entire duration of undergraduate studies",
+    "applicationMethod": "Online via official portal (santoorwomensscholarship.com)",
+    "sourceCycle": "Annual Cycle",
+    "timelineWindow": "Annual Cycle (Typically August – October)",
+    "deadlineInSource": "October annually",
+    "currentStatus": "Annual Cycle (Aug – Oct)",
+    "dataQualityNextAction": "Dedicated empowerment scholarship for girl students entering college.",
+    "evidenceType": "Official Corporate Foundation Portal",
+    "officialUrl": "https://www.santoorwomensscholarship.com",
+    "lastVerifiedDate": "2026-10-25",
+    "isHistorical": false,
+    "isCurrentCycleVerified": true,
+    "parsedCriteria": {
+      "gender": "Female",
+      "courses": [
+        "Undergraduate",
+        "B.Sc",
+        "BA",
+        "B.Com"
+      ],
+      "studyYears": [
+        "1st Year"
+      ]
+    },
+    "submissionType": "online_portal",
+    "submissionModeLabel": "Online Portal (santoorwomensscholarship.com)",
+    "cycleType": "Annual Recurring Scheme"
+  },
+  {
+    "id": "loreal-india-young-women-in-science",
+    "name": "L'Oréal India For Young Women In Science Scholarship",
+    "provider": "L'Oréal India",
+    "category": "Private / Corporate Foundation",
+    "awardType": "scholarship_grant",
+    "institutionEligibility": "Any recognized higher education institution in India",
+    "studyLevel": "First year graduation in pure/applied sciences, Engineering, Medicine, Biotechnology",
+    "academicYearRestriction": "Passed Class 12 in science stream in current academic year",
+    "domicileGeography": "All India",
+    "marksMeritRule": "Minimum 85% in PCM / PCB / PCMB in Class 12 Board Examination",
+    "incomeNeedRule": "Annual family income not exceeding ₹6,00,000",
+    "otherCriteriaExclusions": "Exclusive to female science scholars across India. Covers college fees throughout graduation.",
+    "awardBenefit": "₹2,50,000 total grant (Disbursed in equal annual installments throughout graduation)",
+    "applicationMethod": "Online application via L'Oréal India CSR portal",
+    "sourceCycle": "Annual Cycle",
+    "timelineWindow": "Annual Cycle (Typically July – September)",
+    "deadlineInSource": "September annually",
+    "currentStatus": "Annual Cycle (July – Sept)",
+    "dataQualityNextAction": "Prestigious national STEM award for top-performing female science students.",
+    "evidenceType": "Official Corporate Portal",
+    "officialUrl": "https://www.loreal.com/en/india/",
+    "lastVerifiedDate": "2026-10-25",
+    "isHistorical": false,
+    "isCurrentCycleVerified": true,
+    "parsedCriteria": {
+      "gender": "Female",
+      "courses": [
+        "Engineering",
+        "BE",
+        "B.Tech",
+        "MBBS",
+        "B.Sc",
+        "Science"
+      ],
+      "studyYears": [
+        "1st Year"
+      ],
+      "minMarksPercent": 85,
+      "maxIncome": 600000
+    },
+    "submissionType": "online_portal",
+    "submissionModeLabel": "Online CSR Portal",
+    "cycleType": "Annual Recurring Scheme"
+  }
+]

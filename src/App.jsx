@@ -1,36 +1,119 @@
-import React from 'react';
+import React, { useState } from 'react';
+import { AuthProvider } from './context/AuthContext';
 import { Navbar } from './components/Navbar';
-import { Hero } from './components/Hero';
-import { About } from './components/About';
-import { Skills } from './components/Skills';
-import { Projects } from './components/Projects';
-import { Education } from './components/Education';
-import { Contact } from './components/Contact';
+import { HonestNoticeBanner } from './components/HonestNoticeBanner';
 import { Footer } from './components/Footer';
-import './index.css';
 
-export const App = () => {
+import { Home } from './pages/Home';
+import { FindScholarships } from './pages/FindScholarships';
+import { ScholarshipDetail } from './pages/ScholarshipDetail';
+import { EligibilityMatching } from './pages/EligibilityMatching';
+import { SavedScholarships } from './pages/SavedScholarships';
+import { MyApplications } from './pages/MyApplications';
+import { AdminDashboard } from './pages/AdminDashboard';
+import { Login } from './pages/Login';
+import { Register } from './pages/Register';
+
+export function App() {
+  const [activeTab, setActiveTab] = useState('home');
+  const [selectedScholarshipId, setSelectedScholarshipId] = useState(null);
+  const [directoryFilters, setDirectoryFilters] = useState({});
+
+  const handleNavigate = (tab, filterParams = null) => {
+    if (filterParams) {
+      setDirectoryFilters(filterParams);
+    }
+    setActiveTab(tab);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const handleSelectScholarship = (id) => {
+    setSelectedScholarshipId(id);
+    setActiveTab('detail');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const handleBackToDirectory = () => {
+    setActiveTab('scholarships');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
   return (
-    <div className="portfolio-app">
-      {/* Accessible Skip Link */}
-      <a href="#main-content" className="skip-link">
-        Skip to main content
-      </a>
+    <AuthProvider>
+      <div className="app-shell">
+        <HonestNoticeBanner />
+        <Navbar
+          activeTab={activeTab}
+          setActiveTab={setActiveTab}
+          onNavigate={handleNavigate}
+        />
 
-      <Navbar />
+        <main className="main-content">
+          {activeTab === 'home' && (
+            <Home
+              onNavigate={handleNavigate}
+              onSelectScholarship={handleSelectScholarship}
+            />
+          )}
 
-      <main id="main-content">
-        <Hero />
-        <About />
-        <Skills />
-        <Projects />
-        <Education />
-        <Contact />
-      </main>
+          {activeTab === 'scholarships' && (
+            <FindScholarships
+              initialFilters={directoryFilters}
+              onSelectScholarship={handleSelectScholarship}
+            />
+          )}
 
-      <Footer />
-    </div>
+          {activeTab === 'detail' && (
+            <ScholarshipDetail
+              scholarshipId={selectedScholarshipId}
+              onBack={handleBackToDirectory}
+              onNavigate={handleNavigate}
+            />
+          )}
+
+          {activeTab === 'eligibility' && (
+            <EligibilityMatching
+              onSelectScholarship={handleSelectScholarship}
+            />
+          )}
+
+          {activeTab === 'saved' && (
+            <SavedScholarships
+              onSelectScholarship={handleSelectScholarship}
+              onNavigate={handleNavigate}
+            />
+          )}
+
+          {activeTab === 'tracker' && (
+            <MyApplications
+              onSelectScholarship={handleSelectScholarship}
+              onNavigate={handleNavigate}
+            />
+          )}
+
+          {activeTab === 'admin' && (
+            <AdminDashboard
+              onSelectScholarship={handleSelectScholarship}
+            />
+          )}
+
+          {activeTab === 'login' && (
+            <Login
+              onNavigate={handleNavigate}
+            />
+          )}
+
+          {activeTab === 'register' && (
+            <Register
+              onNavigate={handleNavigate}
+            />
+          )}
+        </main>
+
+        <Footer />
+      </div>
+    </AuthProvider>
   );
-};
+}
 
 export default App;
